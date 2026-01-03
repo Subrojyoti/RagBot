@@ -1,0 +1,1363 @@
+2026-01-03 16:01:43,929 - lightrag - INFO - [] Created new empty graph file: C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml
+2026-01-03 16:04:01,390 - lightrag - INFO - [] Created new empty graph file: C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml
+2026-01-03 16:10:13,493 - lightrag - INFO - [] Created new empty graph file: C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml
+2026-01-03 16:10:13,493 - lightrag - INFO - [] Process 13136 KV load full_docs with 0 records
+2026-01-03 16:10:13,493 - lightrag - INFO - [] Process 13136 KV load text_chunks with 0 records
+2026-01-03 16:10:13,493 - lightrag - INFO - [] Process 13136 KV load full_entities with 0 records
+2026-01-03 16:10:13,511 - lightrag - INFO - [] Process 13136 KV load full_relations with 0 records
+2026-01-03 16:10:13,512 - lightrag - INFO - [] Process 13136 KV load entity_chunks with 0 records
+2026-01-03 16:10:13,513 - lightrag - INFO - [] Process 13136 KV load relation_chunks with 0 records
+2026-01-03 16:10:13,513 - lightrag - INFO - [] Process 13136 KV load llm_response_cache with 0 records
+2026-01-03 16:10:13,514 - lightrag - INFO - [] Process 13136 doc status load doc_status with 0 records
+2026-01-03 16:10:13,517 - lightrag - INFO - Processing 1 document(s)
+2026-01-03 16:10:13,517 - lightrag - INFO - Extracting stage 1/1: unknown_source
+2026-01-03 16:10:13,517 - lightrag - INFO - Processing d-id: doc-f88be130d8a5944b7bab89fcec1fff62
+2026-01-03 16:10:13,585 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2026-01-03 16:10:16,120 - lightrag - ERROR - Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\lightrag.py", line 1895, in process_document
+    await asyncio.gather(*first_stage_tasks)
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\kg\nano_vector_db_impl.py", line 124, in upsert
+    embeddings_list = await asyncio.gather(*embedding_tasks)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\utils.py", line 522, in __call__
+    raise ValueError(
+ValueError: Vector count mismatch: expected 1 vectors but got 2 vectors (from embedding result).
+
+2026-01-03 16:10:16,136 - lightrag - ERROR - Failed to extract document 1/1: unknown_source
+2026-01-03 16:10:16,136 - lightrag - INFO - Enqueued document processing pipeline stopped
+2026-01-03 16:13:21,797 - lightrag - INFO - [] Created new empty graph file: C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml
+2026-01-03 16:13:21,818 - lightrag - INFO - [] Process 9912 KV load full_docs with 1 records
+2026-01-03 16:13:21,819 - lightrag - INFO - [] Process 9912 KV load text_chunks with 0 records
+2026-01-03 16:13:21,820 - lightrag - INFO - [] Process 9912 KV load full_entities with 0 records
+2026-01-03 16:13:21,821 - lightrag - INFO - [] Process 9912 KV load full_relations with 0 records
+2026-01-03 16:13:21,821 - lightrag - INFO - [] Process 9912 KV load entity_chunks with 0 records
+2026-01-03 16:13:21,821 - lightrag - INFO - [] Process 9912 KV load relation_chunks with 0 records
+2026-01-03 16:13:21,821 - lightrag - INFO - [] Process 9912 KV load llm_response_cache with 0 records
+2026-01-03 16:13:21,821 - lightrag - INFO - [] Process 9912 doc status load doc_status with 1 records
+2026-01-03 16:13:21,821 - lightrag - WARNING - Ignoring document ID (already exists): doc-f88be130d8a5944b7bab89fcec1fff62 (unknown_source)
+2026-01-03 16:13:21,821 - lightrag - WARNING - No new unique documents were found.
+2026-01-03 16:13:21,826 - lightrag - INFO - Reset 1 documents from PROCESSING/FAILED to PENDING status
+2026-01-03 16:13:21,827 - lightrag - INFO - Processing 1 document(s)
+2026-01-03 16:13:21,828 - lightrag - INFO - Extracting stage 1/1: unknown_source
+2026-01-03 16:13:21,828 - lightrag - INFO - Processing d-id: doc-f88be130d8a5944b7bab89fcec1fff62
+2026-01-03 16:13:21,852 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2026-01-03 16:13:24,032 - lightrag - ERROR - Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\lightrag.py", line 1895, in process_document
+    await asyncio.gather(*first_stage_tasks)
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\kg\nano_vector_db_impl.py", line 124, in upsert
+    embeddings_list = await asyncio.gather(*embedding_tasks)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\utils.py", line 522, in __call__
+    raise ValueError(
+ValueError: Vector count mismatch: expected 1 vectors but got 2 vectors (from embedding result).
+
+2026-01-03 16:13:24,036 - lightrag - ERROR - Failed to extract document 1/1: unknown_source
+2026-01-03 16:13:24,042 - lightrag - INFO - Enqueued document processing pipeline stopped
+2026-01-03 16:13:24,052 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2026-01-03 16:13:24,160 - lightrag - ERROR - LLM func: Error in decorated function for task 2150575016832_2572697.328: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gpt-4o-mini is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-01-03 16:13:24,160 - lightrag - ERROR - Query failed: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gpt-4o-mini is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+2026-01-03 16:54:41,642 - lightrag - INFO - [] Created new empty graph file: C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml
+2026-01-03 16:54:41,647 - lightrag - INFO - [] Process 10344 KV load full_docs with 1 records
+2026-01-03 16:54:41,648 - lightrag - INFO - [] Process 10344 KV load text_chunks with 0 records
+2026-01-03 16:54:41,649 - lightrag - INFO - [] Process 10344 KV load full_entities with 0 records
+2026-01-03 16:54:41,649 - lightrag - INFO - [] Process 10344 KV load full_relations with 0 records
+2026-01-03 16:54:41,651 - lightrag - INFO - [] Process 10344 KV load entity_chunks with 0 records
+2026-01-03 16:54:41,652 - lightrag - INFO - [] Process 10344 KV load relation_chunks with 0 records
+2026-01-03 16:54:41,653 - lightrag - INFO - [] Process 10344 KV load llm_response_cache with 0 records
+2026-01-03 16:54:41,654 - lightrag - INFO - [] Process 10344 doc status load doc_status with 1 records
+2026-01-03 16:54:41,659 - lightrag - INFO - Reset 1 documents from PROCESSING/FAILED to PENDING status
+2026-01-03 16:54:41,662 - lightrag - INFO - Processing 2 document(s)
+2026-01-03 16:54:41,663 - lightrag - INFO - Extracting stage 1/2: unknown_source
+2026-01-03 16:54:41,664 - lightrag - INFO - Processing d-id: doc-f88be130d8a5944b7bab89fcec1fff62
+2026-01-03 16:54:41,665 - lightrag - INFO - Extracting stage 2/2: unknown_source
+2026-01-03 16:54:41,665 - lightrag - INFO - Processing d-id: doc-8be07c855a622dd3f1fe3f749165357a
+2026-01-03 16:54:41,682 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2026-01-03 16:54:43,967 - lightrag - ERROR - Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\lightrag.py", line 1895, in process_document
+    await asyncio.gather(*first_stage_tasks)
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\kg\nano_vector_db_impl.py", line 124, in upsert
+    embeddings_list = await asyncio.gather(*embedding_tasks)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\utils.py", line 522, in __call__
+    raise ValueError(
+ValueError: Vector count mismatch: expected 1 vectors but got 2 vectors (from embedding result).
+
+2026-01-03 16:54:43,969 - lightrag - ERROR - Failed to extract document 1/2: unknown_source
+2026-01-03 16:54:43,995 - lightrag - ERROR - Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\lightrag.py", line 1895, in process_document
+    await asyncio.gather(*first_stage_tasks)
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\kg\nano_vector_db_impl.py", line 124, in upsert
+    embeddings_list = await asyncio.gather(*embedding_tasks)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\utils.py", line 522, in __call__
+    raise ValueError(
+ValueError: Vector count mismatch: expected 1 vectors but got 2 vectors (from embedding result).
+
+2026-01-03 16:54:44,003 - lightrag - ERROR - Failed to extract document 2/2: unknown_source
+2026-01-03 16:54:44,006 - lightrag - INFO - Enqueued document processing pipeline stopped
+2026-01-03 16:54:44,009 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2026-01-03 16:54:45,123 - lightrag - INFO -  == LLM cache == saving: hybrid:keywords:3afa895511cc8c07cdc4a0096fc63a0a
+2026-01-03 16:54:45,507 - lightrag - WARNING - Failed to pre-compute query embedding: Vector count mismatch: expected 1 vectors but got 2 vectors (from embedding result).
+2026-01-03 16:54:45,522 - lightrag - INFO - Query nodes: Subrojyoti Paul, Degrees (top_k:3, cosine:0.2)
+2026-01-03 16:54:45,908 - lightrag - ERROR - Query failed: Vector count mismatch: expected 1 vectors but got 2 vectors (from embedding result).
+2026-01-03 16:59:36,369 - lightrag - INFO - [] Created new empty graph file: C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml
+2026-01-03 16:59:36,385 - lightrag - INFO - [] Process 2772 KV load full_docs with 2 records
+2026-01-03 16:59:36,385 - lightrag - INFO - [] Process 2772 KV load text_chunks with 0 records
+2026-01-03 16:59:36,385 - lightrag - INFO - [] Process 2772 KV load full_entities with 0 records
+2026-01-03 16:59:36,385 - lightrag - INFO - [] Process 2772 KV load full_relations with 0 records
+2026-01-03 16:59:36,385 - lightrag - INFO - [] Process 2772 KV load entity_chunks with 0 records
+2026-01-03 16:59:36,385 - lightrag - INFO - [] Process 2772 KV load relation_chunks with 0 records
+2026-01-03 16:59:36,385 - lightrag - INFO - [] Process 2772 KV load llm_response_cache with 0 records
+2026-01-03 16:59:36,385 - lightrag - INFO - [] Process 2772 doc status load doc_status with 2 records
+2026-01-03 16:59:36,385 - lightrag - WARNING - Ignoring document ID (already exists): doc-8be07c855a622dd3f1fe3f749165357a (unknown_source)
+2026-01-03 16:59:36,385 - lightrag - WARNING - No new unique documents were found.
+2026-01-03 16:59:36,395 - lightrag - INFO - Reset 2 documents from PROCESSING/FAILED to PENDING status
+2026-01-03 16:59:36,395 - lightrag - INFO - Processing 2 document(s)
+2026-01-03 16:59:36,395 - lightrag - INFO - Extracting stage 1/2: unknown_source
+2026-01-03 16:59:36,395 - lightrag - INFO - Processing d-id: doc-f88be130d8a5944b7bab89fcec1fff62
+2026-01-03 16:59:36,395 - lightrag - INFO - Extracting stage 2/2: unknown_source
+2026-01-03 16:59:36,395 - lightrag - INFO - Processing d-id: doc-8be07c855a622dd3f1fe3f749165357a
+2026-01-03 16:59:36,408 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2026-01-03 16:59:38,529 - lightrag - ERROR - Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\lightrag.py", line 1895, in process_document
+    await asyncio.gather(*first_stage_tasks)
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\kg\nano_vector_db_impl.py", line 124, in upsert
+    embeddings_list = await asyncio.gather(*embedding_tasks)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\utils.py", line 522, in __call__
+    raise ValueError(
+ValueError: Vector count mismatch: expected 1 vectors but got 2 vectors (from embedding result).
+
+2026-01-03 16:59:38,529 - lightrag - ERROR - Failed to extract document 2/2: unknown_source
+2026-01-03 16:59:38,740 - lightrag - ERROR - Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\lightrag.py", line 1895, in process_document
+    await asyncio.gather(*first_stage_tasks)
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\kg\nano_vector_db_impl.py", line 124, in upsert
+    embeddings_list = await asyncio.gather(*embedding_tasks)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\utils.py", line 522, in __call__
+    raise ValueError(
+ValueError: Vector count mismatch: expected 1 vectors but got 2 vectors (from embedding result).
+
+2026-01-03 16:59:38,744 - lightrag - ERROR - Failed to extract document 1/2: unknown_source
+2026-01-03 16:59:38,750 - lightrag - INFO - Enqueued document processing pipeline stopped
+2026-01-03 16:59:38,762 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2026-01-03 16:59:39,414 - lightrag - INFO -  == LLM cache == saving: hybrid:keywords:3afa895511cc8c07cdc4a0096fc63a0a
+2026-01-03 16:59:39,806 - lightrag - WARNING - Failed to pre-compute query embedding: Vector count mismatch: expected 1 vectors but got 2 vectors (from embedding result).
+2026-01-03 16:59:39,822 - lightrag - INFO - Query nodes: Subrojyoti Paul, Degrees (top_k:3, cosine:0.2)
+2026-01-03 16:59:40,217 - lightrag - ERROR - Query failed: Vector count mismatch: expected 1 vectors but got 2 vectors (from embedding result).
+2026-01-03 17:06:42,622 - lightrag - INFO - [] Created new empty graph file: C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml
+2026-01-03 17:06:42,622 - lightrag - INFO - [] Process 15144 KV load full_docs with 2 records
+2026-01-03 17:06:42,622 - lightrag - INFO - [] Process 15144 KV load text_chunks with 0 records
+2026-01-03 17:06:42,622 - lightrag - INFO - [] Process 15144 KV load full_entities with 0 records
+2026-01-03 17:06:42,622 - lightrag - INFO - [] Process 15144 KV load full_relations with 0 records
+2026-01-03 17:06:42,622 - lightrag - INFO - [] Process 15144 KV load entity_chunks with 0 records
+2026-01-03 17:06:42,638 - lightrag - INFO - [] Process 15144 KV load relation_chunks with 0 records
+2026-01-03 17:06:42,639 - lightrag - INFO - [] Process 15144 KV load llm_response_cache with 0 records
+2026-01-03 17:06:42,641 - lightrag - INFO - [] Process 15144 doc status load doc_status with 2 records
+2026-01-03 17:06:42,642 - lightrag - WARNING - Ignoring document ID (already exists): doc-8be07c855a622dd3f1fe3f749165357a (unknown_source)
+2026-01-03 17:06:42,643 - lightrag - WARNING - No new unique documents were found.
+2026-01-03 17:06:42,647 - lightrag - INFO - Reset 2 documents from PROCESSING/FAILED to PENDING status
+2026-01-03 17:06:42,648 - lightrag - INFO - Processing 2 document(s)
+2026-01-03 17:06:42,649 - lightrag - INFO - Extracting stage 1/2: unknown_source
+2026-01-03 17:06:42,649 - lightrag - INFO - Processing d-id: doc-f88be130d8a5944b7bab89fcec1fff62
+2026-01-03 17:06:42,650 - lightrag - INFO - Extracting stage 2/2: unknown_source
+2026-01-03 17:06:42,651 - lightrag - INFO - Processing d-id: doc-8be07c855a622dd3f1fe3f749165357a
+2026-01-03 17:06:42,666 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2026-01-03 17:06:44,827 - lightrag - ERROR - Embedding func: Error in decorated function for task 2320710166528_2575895.937: Vector count mismatch: expected 1 vectors but got 2 vectors (from embedding result).
+2026-01-03 17:06:44,846 - lightrag - ERROR - Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\lightrag.py", line 1895, in process_document
+    await asyncio.gather(*first_stage_tasks)
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\kg\nano_vector_db_impl.py", line 124, in upsert
+    embeddings_list = await asyncio.gather(*embedding_tasks)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\utils.py", line 503, in __call__
+    result = await self.func(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\utils.py", line 1016, in wait_func
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\utils.py", line 720, in worker
+    result = await asyncio.wait_for(
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python311\Lib\asyncio\tasks.py", line 489, in wait_for
+    return fut.result()
+           ^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\src\lightRag_handler.py", line 14, in __call__
+    embeddings = await self.func(texts)
+                 ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\utils.py", line 522, in __call__
+    raise ValueError(
+ValueError: Vector count mismatch: expected 1 vectors but got 2 vectors (from embedding result).
+
+2026-01-03 17:06:44,852 - lightrag - ERROR - Failed to extract document 1/2: unknown_source
+2026-01-03 17:06:45,088 - lightrag - ERROR - Embedding func: Error in decorated function for task 2320710172480_2575895.953: Vector count mismatch: expected 1 vectors but got 2 vectors (from embedding result).
+2026-01-03 17:06:45,088 - lightrag - ERROR - Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\lightrag.py", line 1895, in process_document
+    await asyncio.gather(*first_stage_tasks)
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\kg\nano_vector_db_impl.py", line 124, in upsert
+    embeddings_list = await asyncio.gather(*embedding_tasks)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\utils.py", line 503, in __call__
+    result = await self.func(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\utils.py", line 1016, in wait_func
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\utils.py", line 720, in worker
+    result = await asyncio.wait_for(
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python311\Lib\asyncio\tasks.py", line 489, in wait_for
+    return fut.result()
+           ^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\src\lightRag_handler.py", line 14, in __call__
+    embeddings = await self.func(texts)
+                 ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\utils.py", line 522, in __call__
+    raise ValueError(
+ValueError: Vector count mismatch: expected 1 vectors but got 2 vectors (from embedding result).
+
+2026-01-03 17:06:45,111 - lightrag - ERROR - Failed to extract document 2/2: unknown_source
+2026-01-03 17:06:45,114 - lightrag - INFO - Enqueued document processing pipeline stopped
+2026-01-03 17:06:45,116 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2026-01-03 17:06:45,963 - lightrag - INFO -  == LLM cache == saving: hybrid:keywords:3afa895511cc8c07cdc4a0096fc63a0a
+2026-01-03 17:06:46,331 - lightrag - ERROR - Embedding func: Error in decorated function for task 2320704457984_2575899.234: Vector count mismatch: expected 1 vectors but got 2 vectors (from embedding result).
+2026-01-03 17:06:46,331 - lightrag - WARNING - Failed to pre-compute query embedding: Vector count mismatch: expected 1 vectors but got 2 vectors (from embedding result).
+2026-01-03 17:06:46,331 - lightrag - INFO - Query nodes: Subrojyoti Paul (top_k:3, cosine:0.2)
+2026-01-03 17:06:46,732 - lightrag - ERROR - Embedding func: Error in decorated function for task 2320704457984_2575899.609: Vector count mismatch: expected 1 vectors but got 2 vectors (from embedding result).
+2026-01-03 17:06:46,732 - lightrag - ERROR - Query failed: Vector count mismatch: expected 1 vectors but got 2 vectors (from embedding result).
+2026-01-03 17:08:39,728 - lightrag - INFO - [] Created new empty graph file: C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml
+2026-01-03 17:08:39,728 - lightrag - INFO - [] Process 8876 KV load full_docs with 2 records
+2026-01-03 17:08:39,728 - lightrag - INFO - [] Process 8876 KV load text_chunks with 0 records
+2026-01-03 17:08:39,728 - lightrag - INFO - [] Process 8876 KV load full_entities with 0 records
+2026-01-03 17:08:39,728 - lightrag - INFO - [] Process 8876 KV load full_relations with 0 records
+2026-01-03 17:08:39,728 - lightrag - INFO - [] Process 8876 KV load entity_chunks with 0 records
+2026-01-03 17:08:39,728 - lightrag - INFO - [] Process 8876 KV load relation_chunks with 0 records
+2026-01-03 17:08:39,728 - lightrag - INFO - [] Process 8876 KV load llm_response_cache with 0 records
+2026-01-03 17:08:39,728 - lightrag - INFO - [] Process 8876 doc status load doc_status with 2 records
+2026-01-03 17:08:39,728 - lightrag - WARNING - Ignoring document ID (already exists): doc-8be07c855a622dd3f1fe3f749165357a (unknown_source)
+2026-01-03 17:08:39,728 - lightrag - WARNING - No new unique documents were found.
+2026-01-03 17:08:39,745 - lightrag - INFO - Reset 2 documents from PROCESSING/FAILED to PENDING status
+2026-01-03 17:08:39,746 - lightrag - INFO - Processing 2 document(s)
+2026-01-03 17:08:39,747 - lightrag - INFO - Extracting stage 1/2: unknown_source
+2026-01-03 17:08:39,747 - lightrag - INFO - Processing d-id: doc-f88be130d8a5944b7bab89fcec1fff62
+2026-01-03 17:08:39,748 - lightrag - INFO - Extracting stage 2/2: unknown_source
+2026-01-03 17:08:39,749 - lightrag - INFO - Processing d-id: doc-8be07c855a622dd3f1fe3f749165357a
+2026-01-03 17:08:39,763 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2026-01-03 17:08:41,860 - lightrag - ERROR - Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\lightrag.py", line 1895, in process_document
+    await asyncio.gather(*first_stage_tasks)
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\kg\nano_vector_db_impl.py", line 124, in upsert
+    embeddings_list = await asyncio.gather(*embedding_tasks)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\utils.py", line 522, in __call__
+    raise ValueError(
+ValueError: Vector count mismatch: expected 1 vectors but got 2 vectors (from embedding result).
+
+2026-01-03 17:08:41,860 - lightrag - ERROR - Failed to extract document 2/2: unknown_source
+2026-01-03 17:08:42,073 - lightrag - ERROR - Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\lightrag.py", line 1895, in process_document
+    await asyncio.gather(*first_stage_tasks)
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\kg\nano_vector_db_impl.py", line 124, in upsert
+    embeddings_list = await asyncio.gather(*embedding_tasks)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\utils.py", line 522, in __call__
+    raise ValueError(
+ValueError: Vector count mismatch: expected 1 vectors but got 2 vectors (from embedding result).
+
+2026-01-03 17:08:42,073 - lightrag - ERROR - Failed to extract document 1/2: unknown_source
+2026-01-03 17:08:42,086 - lightrag - INFO - Enqueued document processing pipeline stopped
+2026-01-03 17:08:42,098 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2026-01-03 17:08:43,129 - lightrag - INFO -  == LLM cache == saving: hybrid:keywords:3afa895511cc8c07cdc4a0096fc63a0a
+2026-01-03 17:08:43,497 - lightrag - WARNING - Failed to pre-compute query embedding: Vector count mismatch: expected 1 vectors but got 2 vectors (from embedding result).
+2026-01-03 17:08:43,512 - lightrag - INFO - Query nodes: Subrojyoti Paul, Degrees, Profession (top_k:3, cosine:0.2)
+2026-01-03 17:08:43,916 - lightrag - ERROR - Query failed: Vector count mismatch: expected 1 vectors but got 2 vectors (from embedding result).
+2026-01-03 17:12:32,315 - lightrag - INFO - [] Created new empty graph file: C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml
+2026-01-03 17:12:32,315 - lightrag - INFO - [] Process 4520 KV load full_docs with 2 records
+2026-01-03 17:12:32,315 - lightrag - INFO - [] Process 4520 KV load text_chunks with 0 records
+2026-01-03 17:12:32,315 - lightrag - INFO - [] Process 4520 KV load full_entities with 0 records
+2026-01-03 17:12:32,315 - lightrag - INFO - [] Process 4520 KV load full_relations with 0 records
+2026-01-03 17:12:32,323 - lightrag - INFO - [] Process 4520 KV load entity_chunks with 0 records
+2026-01-03 17:12:32,324 - lightrag - INFO - [] Process 4520 KV load relation_chunks with 0 records
+2026-01-03 17:12:32,325 - lightrag - INFO - [] Process 4520 KV load llm_response_cache with 0 records
+2026-01-03 17:12:32,325 - lightrag - INFO - [] Process 4520 doc status load doc_status with 2 records
+2026-01-03 17:12:32,326 - lightrag - WARNING - Ignoring document ID (already exists): doc-8be07c855a622dd3f1fe3f749165357a (unknown_source)
+2026-01-03 17:12:32,327 - lightrag - WARNING - No new unique documents were found.
+2026-01-03 17:12:32,329 - lightrag - INFO - Reset 2 documents from PROCESSING/FAILED to PENDING status
+2026-01-03 17:12:32,329 - lightrag - INFO - Processing 2 document(s)
+2026-01-03 17:12:32,331 - lightrag - INFO - Extracting stage 1/2: unknown_source
+2026-01-03 17:12:32,332 - lightrag - INFO - Processing d-id: doc-f88be130d8a5944b7bab89fcec1fff62
+2026-01-03 17:12:32,333 - lightrag - INFO - Extracting stage 2/2: unknown_source
+2026-01-03 17:12:32,333 - lightrag - INFO - Processing d-id: doc-8be07c855a622dd3f1fe3f749165357a
+2026-01-03 17:12:32,352 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2026-01-03 17:12:32,353 - lightrag - ERROR - Embedding func: Error in decorated function for task 2381919101824_2576245.625: module 'google.genai' has no attribute 'configure'
+2026-01-03 17:12:32,353 - lightrag - ERROR - Embedding func: Error in decorated function for task 2381919107584_2576245.625: module 'google.genai' has no attribute 'configure'
+2026-01-03 17:12:32,353 - lightrag - ERROR - Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\lightrag.py", line 1895, in process_document
+    await asyncio.gather(*first_stage_tasks)
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\kg\nano_vector_db_impl.py", line 124, in upsert
+    embeddings_list = await asyncio.gather(*embedding_tasks)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\utils.py", line 503, in __call__
+    result = await self.func(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\utils.py", line 1016, in wait_func
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\utils.py", line 720, in worker
+    result = await asyncio.wait_for(
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python311\Lib\asyncio\tasks.py", line 489, in wait_for
+    return fut.result()
+           ^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\src\lightRag_handler.py", line 20, in custom_gemini_embed
+    genai.configure(api_key=api_key)
+    ^^^^^^^^^^^^^^^
+AttributeError: module 'google.genai' has no attribute 'configure'
+
+2026-01-03 17:12:32,363 - lightrag - ERROR - Failed to extract document 1/2: unknown_source
+2026-01-03 17:12:32,366 - lightrag - ERROR - Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\lightrag.py", line 1895, in process_document
+    await asyncio.gather(*first_stage_tasks)
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\kg\nano_vector_db_impl.py", line 124, in upsert
+    embeddings_list = await asyncio.gather(*embedding_tasks)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\utils.py", line 503, in __call__
+    result = await self.func(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\utils.py", line 1016, in wait_func
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\utils.py", line 720, in worker
+    result = await asyncio.wait_for(
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python311\Lib\asyncio\tasks.py", line 489, in wait_for
+    return fut.result()
+           ^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\src\lightRag_handler.py", line 20, in custom_gemini_embed
+    genai.configure(api_key=api_key)
+    ^^^^^^^^^^^^^^^
+AttributeError: module 'google.genai' has no attribute 'configure'
+
+2026-01-03 17:12:32,371 - lightrag - ERROR - Failed to extract document 2/2: unknown_source
+2026-01-03 17:12:32,375 - lightrag - INFO - Enqueued document processing pipeline stopped
+2026-01-03 17:12:32,375 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2026-01-03 17:12:35,214 - lightrag - INFO -  == LLM cache == saving: hybrid:keywords:3afa895511cc8c07cdc4a0096fc63a0a
+2026-01-03 17:12:35,214 - lightrag - ERROR - Embedding func: Error in decorated function for task 2381899451264_2576248.5: module 'google.genai' has no attribute 'configure'
+2026-01-03 17:12:35,214 - lightrag - WARNING - Failed to pre-compute query embedding: module 'google.genai' has no attribute 'configure'
+2026-01-03 17:12:35,214 - lightrag - INFO - Query nodes: Subrojyoti Paul, Degrees, Doctorate, Master's degree, Bachelor's degree (top_k:3, cosine:0.2)
+2026-01-03 17:12:35,224 - lightrag - ERROR - Embedding func: Error in decorated function for task 2381899451264_2576248.5: module 'google.genai' has no attribute 'configure'
+2026-01-03 17:12:35,228 - lightrag - ERROR - Query failed: module 'google.genai' has no attribute 'configure'
+2026-01-03 17:24:59,793 - lightrag - INFO - [] Created new empty graph file: C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml
+2026-01-03 17:24:59,793 - lightrag - INFO - [] Process 3936 KV load full_docs with 2 records
+2026-01-03 17:24:59,793 - lightrag - INFO - [] Process 3936 KV load text_chunks with 0 records
+2026-01-03 17:24:59,793 - lightrag - INFO - [] Process 3936 KV load full_entities with 0 records
+2026-01-03 17:24:59,793 - lightrag - INFO - [] Process 3936 KV load full_relations with 0 records
+2026-01-03 17:24:59,793 - lightrag - INFO - [] Process 3936 KV load entity_chunks with 0 records
+2026-01-03 17:24:59,793 - lightrag - INFO - [] Process 3936 KV load relation_chunks with 0 records
+2026-01-03 17:24:59,793 - lightrag - INFO - [] Process 3936 KV load llm_response_cache with 0 records
+2026-01-03 17:24:59,810 - lightrag - INFO - [] Process 3936 doc status load doc_status with 2 records
+2026-01-03 17:24:59,811 - lightrag - WARNING - Ignoring document ID (already exists): doc-8be07c855a622dd3f1fe3f749165357a (unknown_source)
+2026-01-03 17:24:59,812 - lightrag - WARNING - No new unique documents were found.
+2026-01-03 17:24:59,815 - lightrag - INFO - Reset 2 documents from PROCESSING/FAILED to PENDING status
+2026-01-03 17:24:59,816 - lightrag - INFO - Processing 2 document(s)
+2026-01-03 17:24:59,817 - lightrag - INFO - Extracting stage 1/2: unknown_source
+2026-01-03 17:24:59,818 - lightrag - INFO - Processing d-id: doc-f88be130d8a5944b7bab89fcec1fff62
+2026-01-03 17:24:59,819 - lightrag - INFO - Extracting stage 2/2: unknown_source
+2026-01-03 17:24:59,819 - lightrag - INFO - Processing d-id: doc-8be07c855a622dd3f1fe3f749165357a
+2026-01-03 17:24:59,828 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2026-01-03 17:25:03,526 - lightrag - ERROR - Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\lightrag.py", line 1895, in process_document
+    await asyncio.gather(*first_stage_tasks)
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\kg\nano_vector_db_impl.py", line 124, in upsert
+    embeddings_list = await asyncio.gather(*embedding_tasks)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\utils.py", line 522, in __call__
+    raise ValueError(
+ValueError: Vector count mismatch: expected 1 vectors but got 4 vectors (from embedding result).
+
+2026-01-03 17:25:03,528 - lightrag - ERROR - Failed to extract document 1/2: unknown_source
+2026-01-03 17:25:03,543 - lightrag - ERROR - Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\lightrag.py", line 1895, in process_document
+    await asyncio.gather(*first_stage_tasks)
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\kg\nano_vector_db_impl.py", line 124, in upsert
+    embeddings_list = await asyncio.gather(*embedding_tasks)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\utils.py", line 522, in __call__
+    raise ValueError(
+ValueError: Vector count mismatch: expected 1 vectors but got 4 vectors (from embedding result).
+
+2026-01-03 17:25:03,546 - lightrag - ERROR - Failed to extract document 2/2: unknown_source
+2026-01-03 17:25:03,549 - lightrag - INFO - Enqueued document processing pipeline stopped
+2026-01-03 17:25:03,552 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2026-01-03 17:25:06,362 - lightrag - INFO -  == LLM cache == saving: hybrid:keywords:3afa895511cc8c07cdc4a0096fc63a0a
+2026-01-03 17:25:08,307 - lightrag - WARNING - Failed to pre-compute query embedding: Vector count mismatch: expected 1 vectors but got 4 vectors (from embedding result).
+2026-01-03 17:25:08,308 - lightrag - INFO - Query nodes: Subrojyoti Paul, Degrees (top_k:3, cosine:0.2)
+2026-01-03 17:25:10,441 - lightrag - ERROR - Query failed: Vector count mismatch: expected 1 vectors but got 4 vectors (from embedding result).
+2026-01-03 17:27:13,816 - lightrag - INFO - [] Created new empty graph file: C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml
+2026-01-03 17:27:13,835 - lightrag - INFO - [] Process 5916 KV load full_docs with 2 records
+2026-01-03 17:27:13,836 - lightrag - INFO - [] Process 5916 KV load text_chunks with 0 records
+2026-01-03 17:27:13,837 - lightrag - INFO - [] Process 5916 KV load full_entities with 0 records
+2026-01-03 17:27:13,838 - lightrag - INFO - [] Process 5916 KV load full_relations with 0 records
+2026-01-03 17:27:13,838 - lightrag - INFO - [] Process 5916 KV load entity_chunks with 0 records
+2026-01-03 17:27:13,839 - lightrag - INFO - [] Process 5916 KV load relation_chunks with 0 records
+2026-01-03 17:27:13,840 - lightrag - INFO - [] Process 5916 KV load llm_response_cache with 0 records
+2026-01-03 17:27:13,841 - lightrag - INFO - [] Process 5916 doc status load doc_status with 2 records
+2026-01-03 17:27:13,842 - lightrag - WARNING - Ignoring document ID (already exists): doc-8be07c855a622dd3f1fe3f749165357a (unknown_source)
+2026-01-03 17:27:13,843 - lightrag - WARNING - No new unique documents were found.
+2026-01-03 17:27:13,846 - lightrag - INFO - Reset 2 documents from PROCESSING/FAILED to PENDING status
+2026-01-03 17:27:13,847 - lightrag - INFO - Processing 2 document(s)
+2026-01-03 17:27:13,848 - lightrag - INFO - Extracting stage 1/2: unknown_source
+2026-01-03 17:27:13,849 - lightrag - INFO - Processing d-id: doc-f88be130d8a5944b7bab89fcec1fff62
+2026-01-03 17:27:13,850 - lightrag - INFO - Extracting stage 2/2: unknown_source
+2026-01-03 17:27:13,854 - lightrag - INFO - Processing d-id: doc-8be07c855a622dd3f1fe3f749165357a
+2026-01-03 17:27:13,871 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2026-01-03 17:27:17,373 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2026-01-03 17:27:21,658 - lightrag - INFO -  == LLM cache == saving: default:extract:d3d4de29fb67ff0038eb69278ef6143a
+2026-01-03 17:27:21,686 - lightrag - INFO - Empty entity name found after sanitization. Original: '9.01'
+2026-01-03 17:27:21,686 - lightrag - INFO - Empty target entity found after sanitization. Original: '9.01'
+2026-01-03 17:27:22,505 - lightrag - INFO -  == LLM cache == saving: default:extract:2a42661069ce3a6def59ee1b23c474e8
+2026-01-03 17:27:22,521 - lightrag - INFO - Empty entity name found after sanitization. Original: '9.01'
+2026-01-03 17:27:22,521 - lightrag - INFO - Empty target entity found after sanitization. Original: '9.01'
+2026-01-03 17:27:24,208 - lightrag - INFO -  == LLM cache == saving: default:extract:0ec9da2195825ed450180ba087c8d74d
+2026-01-03 17:27:24,208 - lightrag - INFO - Chunk 1 of 1 extracted 6 Ent + 6 Rel chunk-f88be130d8a5944b7bab89fcec1fff62
+2026-01-03 17:27:24,222 - lightrag - INFO -  == LLM cache == saving: default:extract:d49679afe4113c5f4a246df6713fe180
+2026-01-03 17:27:24,226 - lightrag - INFO - Empty target entity found after sanitization. Original: '9.01'
+2026-01-03 17:27:24,227 - lightrag - INFO - Merging stage 1/2: unknown_source
+2026-01-03 17:27:24,227 - lightrag - INFO - Phase 1: Processing 6 entities from doc-f88be130d8a5944b7bab89fcec1fff62 (async: 8)
+2026-01-03 17:27:24,229 - lightrag - INFO - Chunk 1 of 1 extracted 7 Ent + 7 Rel chunk-8be07c855a622dd3f1fe3f749165357a
+2026-01-03 17:27:24,231 - lightrag - INFO - Merging stage 2/2: unknown_source
+2026-01-03 17:27:24,232 - lightrag - INFO - Phase 1: Processing 7 entities from doc-8be07c855a622dd3f1fe3f749165357a (async: 8)
+2026-01-03 17:27:36,307 - lightrag - INFO - Merged: `Backend Engineer Intern` | 1+1
+2026-01-03 17:27:37,839 - lightrag - INFO - Phase 2: Processing 6 relations from doc-f88be130d8a5944b7bab89fcec1fff62 (async: 8)
+2026-01-03 17:27:37,839 - lightrag - INFO - Merged: `Subrojyoti Paul` | 1+1
+2026-01-03 17:27:39,419 - lightrag - INFO - Merged: `Netenrich` | 1+1
+2026-01-03 17:27:39,419 - lightrag - INFO - Merged: `Mathematics` | 1+1
+2026-01-03 17:27:39,419 - lightrag - INFO - Merged: `Computer Application` | 1+1
+2026-01-03 17:27:45,660 - lightrag - INFO - Phase 2: Processing 7 relations from doc-8be07c855a622dd3f1fe3f749165357a (async: 8)
+2026-01-03 17:27:57,384 - lightrag - INFO - Merged: `Computer Application`~`Subrojyoti Paul` | 1+1
+2026-01-03 17:27:59,306 - lightrag - INFO - Merged: `Netenrich`~`Subrojyoti Paul` | 1+1
+2026-01-03 17:28:01,010 - lightrag - INFO - Merged: `Mathematics`~`Subrojyoti Paul` | 1+1
+2026-01-03 17:28:04,403 - lightrag - INFO - Phase 3: Updating final 6(6+0) entities and  6 relations from doc-f88be130d8a5944b7bab89fcec1fff62
+2026-01-03 17:28:04,415 - lightrag - INFO - Completed merging: 6 entities, 0 extra entities, 6 relations
+2026-01-03 17:28:04,417 - lightrag - INFO - Merged: `Backend Engineer Intern`~`Subrojyoti Paul` | 1+1
+2026-01-03 17:28:04,438 - lightrag - INFO - [] Writing graph with 8 nodes, 8 edges
+2026-01-03 17:28:04,471 - lightrag - INFO - In memory DB persist to disk
+2026-01-03 17:28:04,472 - lightrag - INFO - Completed processing file 1/2: unknown_source
+2026-01-03 17:28:06,383 - lightrag - INFO - Merged: `Backend Engineer Intern`~`Netenrich` | 1+1
+2026-01-03 17:28:08,127 - lightrag - INFO - Phase 3: Updating final 7(7+0) entities and  7 relations from doc-8be07c855a622dd3f1fe3f749165357a
+2026-01-03 17:28:08,127 - lightrag - INFO - Completed merging: 7 entities, 0 extra entities, 7 relations
+2026-01-03 17:28:08,146 - lightrag - INFO - [] Writing graph with 8 nodes, 8 edges
+2026-01-03 17:28:08,150 - lightrag - INFO - In memory DB persist to disk
+2026-01-03 17:28:08,150 - lightrag - INFO - Completed processing file 2/2: unknown_source
+2026-01-03 17:28:08,152 - lightrag - INFO - Enqueued document processing pipeline stopped
+2026-01-03 17:28:09,382 - lightrag - INFO -  == LLM cache == saving: hybrid:keywords:3afa895511cc8c07cdc4a0096fc63a0a
+2026-01-03 17:28:11,145 - lightrag - INFO - Query nodes: Subrojyoti Paul, Degrees, Education, Employment (top_k:3, cosine:0.2)
+2026-01-03 17:28:12,924 - lightrag - INFO - Local query: 3 entites, 7 relations
+2026-01-03 17:28:12,926 - lightrag - INFO - Query edges: Personal information, Profession (top_k:3, cosine:0.2)
+2026-01-03 17:28:14,932 - lightrag - INFO - Global query: 4 entites, 3 relations
+2026-01-03 17:28:14,932 - lightrag - INFO - Raw search results: 5 entities, 7 relations, 0 vector chunks
+2026-01-03 17:28:14,932 - lightrag - INFO - After truncation: 5 entities, 7 relations
+2026-01-03 17:28:14,943 - lightrag - INFO - Selecting 2 from 2 entity-related chunks by vector similarity
+2026-01-03 17:28:14,946 - lightrag - INFO - Find no additional relations-related chunks from 7 relations
+2026-01-03 17:28:14,947 - lightrag - INFO - Round-robin merged chunks: 2 -> 2 (deduplicated 0)
+2026-01-03 17:28:14,955 - lightrag - WARNING - Rerank is enabled but no rerank model is configured. Please set up a rerank model or set enable_rerank=False in query parameters.
+2026-01-03 17:28:14,957 - lightrag - INFO - Final context: 5 entities, 7 relations, 2 chunks
+2026-01-03 17:28:14,958 - lightrag - INFO - Final chunks S+F/O: E3/1 E5/2
+2026-01-03 17:28:16,743 - lightrag - INFO -  == LLM cache == saving: hybrid:query:7ce729f0efcf8e672f98db23ab1ebeda
+2026-01-03 17:47:19,885 - lightrag - INFO - [] Loaded graph from C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml with 8 nodes, 8 edges
+2026-01-03 17:47:19,900 - lightrag - INFO - [] Process 13808 KV load full_docs with 2 records
+2026-01-03 17:47:19,904 - lightrag - INFO - [] Process 13808 KV load text_chunks with 2 records
+2026-01-03 17:47:19,905 - lightrag - INFO - [] Process 13808 KV load full_entities with 2 records
+2026-01-03 17:47:19,907 - lightrag - INFO - [] Process 13808 KV load full_relations with 2 records
+2026-01-03 17:47:19,908 - lightrag - INFO - [] Process 13808 KV load entity_chunks with 8 records
+2026-01-03 17:47:19,911 - lightrag - INFO - [] Process 13808 KV load relation_chunks with 8 records
+2026-01-03 17:47:19,914 - lightrag - INFO - [] Process 13808 KV load llm_response_cache with 6 records
+2026-01-03 17:47:19,921 - lightrag - INFO - [] Process 13808 doc status load doc_status with 2 records
+2026-01-03 17:56:20,461 - lightrag - INFO - Processing 1 document(s)
+2026-01-03 17:56:20,461 - lightrag - INFO - Extracting stage 1/1: unknown_source
+2026-01-03 17:56:20,461 - lightrag - INFO - Processing d-id: doc-7c4767fcd40904e69d5cb4bfaf614668
+2026-01-03 17:56:20,487 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2026-01-03 17:56:22,821 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2026-01-03 17:56:34,963 - lightrag - INFO -  == LLM cache == saving: default:extract:196142c5056b676cabaaa819deeae999
+2026-01-03 17:56:49,514 - lightrag - INFO -  == LLM cache == saving: default:extract:066cb4b9cb35f168c773410daf881b13
+2026-01-03 17:56:49,539 - lightrag - INFO - Chunk 1 of 1 extracted 51 Ent + 61 Rel chunk-7c4767fcd40904e69d5cb4bfaf614668
+2026-01-03 17:56:49,541 - lightrag - INFO - Merging stage 1/1: unknown_source
+2026-01-03 17:56:49,542 - lightrag - INFO - Phase 1: Processing 51 entities from doc-7c4767fcd40904e69d5cb4bfaf614668 (async: 8)
+2026-01-03 17:58:19,209 - lightrag - INFO - Phase 2: Processing 60 relations from doc-7c4767fcd40904e69d5cb4bfaf614668 (async: 8)
+2026-01-03 18:00:10,511 - lightrag - INFO - Phase 3: Updating final 54(51+3) entities and  60 relations from doc-7c4767fcd40904e69d5cb4bfaf614668
+2026-01-03 18:00:10,511 - lightrag - INFO - Completed merging: 51 entities, 3 extra entities, 60 relations
+2026-01-03 18:00:10,549 - lightrag - INFO - [] Writing graph with 62 nodes, 68 edges
+2026-01-03 18:00:10,569 - lightrag - INFO - In memory DB persist to disk
+2026-01-03 18:00:10,569 - lightrag - INFO - Completed processing file 1/1: unknown_source
+2026-01-03 18:00:10,569 - lightrag - INFO - Enqueued document processing pipeline stopped
+2026-01-03 18:03:05,216 - lightrag - INFO - [] Loaded graph from C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml with 62 nodes, 68 edges
+2026-01-03 18:03:05,257 - lightrag - INFO - [] Process 6868 KV load full_docs with 3 records
+2026-01-03 18:03:05,259 - lightrag - INFO - [] Process 6868 KV load text_chunks with 3 records
+2026-01-03 18:03:05,261 - lightrag - INFO - [] Process 6868 KV load full_entities with 3 records
+2026-01-03 18:03:05,261 - lightrag - INFO - [] Process 6868 KV load full_relations with 3 records
+2026-01-03 18:03:05,261 - lightrag - INFO - [] Process 6868 KV load entity_chunks with 62 records
+2026-01-03 18:03:05,269 - lightrag - INFO - [] Process 6868 KV load relation_chunks with 68 records
+2026-01-03 18:03:05,273 - lightrag - INFO - [] Process 6868 KV load llm_response_cache with 8 records
+2026-01-03 18:03:05,280 - lightrag - INFO - [] Process 6868 doc status load doc_status with 3 records
+2026-01-03 18:03:25,716 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2026-01-03 18:03:28,682 - lightrag - INFO -  == LLM cache == saving: hybrid:keywords:7912efae96c22eb6ce8d0b34e3020a96
+2026-01-03 18:03:28,682 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2026-01-03 18:03:31,020 - lightrag - INFO - Query nodes: Raghav Mehta, Library records, Digitization process, Archival data (top_k:3, cosine:0.2)
+2026-01-03 18:03:33,231 - lightrag - INFO - Local query: 3 entites, 9 relations
+2026-01-03 18:03:33,231 - lightrag - INFO - Query edges: Library digitization, Information management, Record keeping (top_k:3, cosine:0.2)
+2026-01-03 18:03:35,464 - lightrag - INFO - Global query: 6 entites, 3 relations
+2026-01-03 18:03:35,465 - lightrag - INFO - Raw search results: 7 entities, 11 relations, 0 vector chunks
+2026-01-03 18:03:35,469 - lightrag - INFO - After truncation: 7 entities, 11 relations
+2026-01-03 18:03:35,470 - lightrag - INFO - Selecting 1 from 1 entity-related chunks by vector similarity
+2026-01-03 18:03:35,471 - lightrag - INFO - Find no additional relations-related chunks from 11 relations
+2026-01-03 18:03:35,472 - lightrag - INFO - Round-robin merged chunks: 1 -> 1 (deduplicated 0)
+2026-01-03 18:03:35,476 - lightrag - WARNING - Rerank is enabled but no rerank model is configured. Please set up a rerank model or set enable_rerank=False in query parameters.
+2026-01-03 18:03:35,478 - lightrag - INFO - Final context: 7 entities, 11 relations, 1 chunks
+2026-01-03 18:03:35,478 - lightrag - INFO - Final chunks S+F/O: E7/1
+2026-01-03 18:03:36,775 - lightrag - INFO -  == LLM cache == saving: hybrid:query:f7bf284aa4be352d24f55c9f2ecd7166
+2026-01-03 18:10:29,465 - lightrag - INFO - [] Loaded graph from C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml with 62 nodes, 68 edges
+2026-01-03 18:10:29,820 - lightrag - INFO - [] Process 16140 KV load full_docs with 3 records
+2026-01-03 18:10:29,858 - lightrag - INFO - [] Process 16140 KV load text_chunks with 3 records
+2026-01-03 18:10:29,917 - lightrag - INFO - [] Process 16140 KV load full_entities with 3 records
+2026-01-03 18:10:30,008 - lightrag - INFO - [] Process 16140 KV load full_relations with 3 records
+2026-01-03 18:10:30,073 - lightrag - INFO - [] Process 16140 KV load entity_chunks with 62 records
+2026-01-03 18:10:30,113 - lightrag - INFO - [] Process 16140 KV load relation_chunks with 68 records
+2026-01-03 18:10:30,117 - lightrag - INFO - [] Process 16140 KV load llm_response_cache with 10 records
+2026-01-03 18:10:30,120 - lightrag - INFO - [] Process 16140 doc status load doc_status with 3 records
+2026-01-03 18:11:03,927 - lightrag - INFO - [] Loaded graph from C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml with 62 nodes, 68 edges
+2026-01-03 18:11:03,951 - lightrag - INFO - [] Process 4520 KV load full_docs with 3 records
+2026-01-03 18:11:03,952 - lightrag - INFO - [] Process 4520 KV load text_chunks with 3 records
+2026-01-03 18:11:03,953 - lightrag - INFO - [] Process 4520 KV load full_entities with 3 records
+2026-01-03 18:11:03,954 - lightrag - INFO - [] Process 4520 KV load full_relations with 3 records
+2026-01-03 18:11:03,956 - lightrag - INFO - [] Process 4520 KV load entity_chunks with 62 records
+2026-01-03 18:11:03,957 - lightrag - INFO - [] Process 4520 KV load relation_chunks with 68 records
+2026-01-03 18:11:03,959 - lightrag - INFO - [] Process 4520 KV load llm_response_cache with 10 records
+2026-01-03 18:11:03,961 - lightrag - INFO - [] Process 4520 doc status load doc_status with 3 records
+2026-01-03 18:13:01,101 - lightrag - INFO - [] Loaded graph from C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml with 62 nodes, 68 edges
+2026-01-03 18:13:01,118 - lightrag - INFO - [] Process 2672 KV load full_docs with 3 records
+2026-01-03 18:13:01,121 - lightrag - INFO - [] Process 2672 KV load text_chunks with 3 records
+2026-01-03 18:13:01,122 - lightrag - INFO - [] Process 2672 KV load full_entities with 3 records
+2026-01-03 18:13:01,123 - lightrag - INFO - [] Process 2672 KV load full_relations with 3 records
+2026-01-03 18:13:01,124 - lightrag - INFO - [] Process 2672 KV load entity_chunks with 62 records
+2026-01-03 18:13:01,126 - lightrag - INFO - [] Process 2672 KV load relation_chunks with 68 records
+2026-01-03 18:13:01,128 - lightrag - INFO - [] Process 2672 KV load llm_response_cache with 10 records
+2026-01-03 18:13:01,130 - lightrag - INFO - [] Process 2672 doc status load doc_status with 3 records
+2026-01-03 18:13:30,470 - lightrag - INFO - [] Loaded graph from C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml with 62 nodes, 68 edges
+2026-01-03 18:13:30,491 - lightrag - INFO - [] Process 14932 KV load full_docs with 3 records
+2026-01-03 18:13:30,493 - lightrag - INFO - [] Process 14932 KV load text_chunks with 3 records
+2026-01-03 18:13:30,494 - lightrag - INFO - [] Process 14932 KV load full_entities with 3 records
+2026-01-03 18:13:30,495 - lightrag - INFO - [] Process 14932 KV load full_relations with 3 records
+2026-01-03 18:13:30,497 - lightrag - INFO - [] Process 14932 KV load entity_chunks with 62 records
+2026-01-03 18:13:30,499 - lightrag - INFO - [] Process 14932 KV load relation_chunks with 68 records
+2026-01-03 18:13:30,503 - lightrag - INFO - [] Process 14932 KV load llm_response_cache with 10 records
+2026-01-03 18:13:30,503 - lightrag - INFO - [] Process 14932 doc status load doc_status with 3 records
+2026-01-03 18:14:08,257 - lightrag - INFO - [] Loaded graph from C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml with 62 nodes, 68 edges
+2026-01-03 18:14:08,271 - lightrag - INFO - [] Process 7800 KV load full_docs with 3 records
+2026-01-03 18:14:08,273 - lightrag - INFO - [] Process 7800 KV load text_chunks with 3 records
+2026-01-03 18:14:08,274 - lightrag - INFO - [] Process 7800 KV load full_entities with 3 records
+2026-01-03 18:14:08,275 - lightrag - INFO - [] Process 7800 KV load full_relations with 3 records
+2026-01-03 18:14:08,277 - lightrag - INFO - [] Process 7800 KV load entity_chunks with 62 records
+2026-01-03 18:14:08,278 - lightrag - INFO - [] Process 7800 KV load relation_chunks with 68 records
+2026-01-03 18:14:08,280 - lightrag - INFO - [] Process 7800 KV load llm_response_cache with 10 records
+2026-01-03 18:14:08,282 - lightrag - INFO - [] Process 7800 doc status load doc_status with 3 records
+2026-01-03 18:15:03,337 - lightrag - INFO - [] Loaded graph from C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml with 62 nodes, 68 edges
+2026-01-03 18:15:03,365 - lightrag - INFO - [] Process 10264 KV load full_docs with 3 records
+2026-01-03 18:15:03,367 - lightrag - INFO - [] Process 10264 KV load text_chunks with 3 records
+2026-01-03 18:15:03,368 - lightrag - INFO - [] Process 10264 KV load full_entities with 3 records
+2026-01-03 18:15:03,370 - lightrag - INFO - [] Process 10264 KV load full_relations with 3 records
+2026-01-03 18:15:03,371 - lightrag - INFO - [] Process 10264 KV load entity_chunks with 62 records
+2026-01-03 18:15:03,373 - lightrag - INFO - [] Process 10264 KV load relation_chunks with 68 records
+2026-01-03 18:15:03,375 - lightrag - INFO - [] Process 10264 KV load llm_response_cache with 10 records
+2026-01-03 18:15:03,376 - lightrag - INFO - [] Process 10264 doc status load doc_status with 3 records
+2026-01-03 18:15:19,645 - lightrag - INFO - [] Loaded graph from C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml with 62 nodes, 68 edges
+2026-01-03 18:15:19,664 - lightrag - INFO - [] Process 14024 KV load full_docs with 3 records
+2026-01-03 18:15:19,665 - lightrag - INFO - [] Process 14024 KV load text_chunks with 3 records
+2026-01-03 18:15:19,666 - lightrag - INFO - [] Process 14024 KV load full_entities with 3 records
+2026-01-03 18:15:19,666 - lightrag - INFO - [] Process 14024 KV load full_relations with 3 records
+2026-01-03 18:15:19,670 - lightrag - INFO - [] Process 14024 KV load entity_chunks with 62 records
+2026-01-03 18:15:19,672 - lightrag - INFO - [] Process 14024 KV load relation_chunks with 68 records
+2026-01-03 18:15:19,674 - lightrag - INFO - [] Process 14024 KV load llm_response_cache with 10 records
+2026-01-03 18:15:19,675 - lightrag - INFO - [] Process 14024 doc status load doc_status with 3 records
+2026-01-03 18:15:27,502 - lightrag - INFO - [] Loaded graph from C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml with 62 nodes, 68 edges
+2026-01-03 18:15:27,521 - lightrag - INFO - [] Process 12528 KV load full_docs with 3 records
+2026-01-03 18:15:27,522 - lightrag - INFO - [] Process 12528 KV load text_chunks with 3 records
+2026-01-03 18:15:27,524 - lightrag - INFO - [] Process 12528 KV load full_entities with 3 records
+2026-01-03 18:15:27,525 - lightrag - INFO - [] Process 12528 KV load full_relations with 3 records
+2026-01-03 18:15:27,526 - lightrag - INFO - [] Process 12528 KV load entity_chunks with 62 records
+2026-01-03 18:15:27,528 - lightrag - INFO - [] Process 12528 KV load relation_chunks with 68 records
+2026-01-03 18:15:27,531 - lightrag - INFO - [] Process 12528 KV load llm_response_cache with 10 records
+2026-01-03 18:15:27,532 - lightrag - INFO - [] Process 12528 doc status load doc_status with 3 records
+2026-01-03 18:19:10,312 - lightrag - INFO - [] Loaded graph from C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml with 62 nodes, 68 edges
+2026-01-03 18:19:10,331 - lightrag - INFO - [] Process 15892 KV load full_docs with 3 records
+2026-01-03 18:19:10,333 - lightrag - INFO - [] Process 15892 KV load text_chunks with 3 records
+2026-01-03 18:19:10,335 - lightrag - INFO - [] Process 15892 KV load full_entities with 3 records
+2026-01-03 18:19:10,336 - lightrag - INFO - [] Process 15892 KV load full_relations with 3 records
+2026-01-03 18:19:10,339 - lightrag - INFO - [] Process 15892 KV load entity_chunks with 62 records
+2026-01-03 18:19:10,341 - lightrag - INFO - [] Process 15892 KV load relation_chunks with 68 records
+2026-01-03 18:19:10,343 - lightrag - INFO - [] Process 15892 KV load llm_response_cache with 10 records
+2026-01-03 18:19:10,345 - lightrag - INFO - [] Process 15892 doc status load doc_status with 3 records
+2026-01-03 18:19:44,213 - lightrag - INFO - [] Loaded graph from C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml with 62 nodes, 68 edges
+2026-01-03 18:19:44,232 - lightrag - INFO - [] Process 8812 KV load full_docs with 3 records
+2026-01-03 18:19:44,234 - lightrag - INFO - [] Process 8812 KV load text_chunks with 3 records
+2026-01-03 18:19:44,235 - lightrag - INFO - [] Process 8812 KV load full_entities with 3 records
+2026-01-03 18:19:44,237 - lightrag - INFO - [] Process 8812 KV load full_relations with 3 records
+2026-01-03 18:19:44,239 - lightrag - INFO - [] Process 8812 KV load entity_chunks with 62 records
+2026-01-03 18:19:44,240 - lightrag - INFO - [] Process 8812 KV load relation_chunks with 68 records
+2026-01-03 18:19:44,242 - lightrag - INFO - [] Process 8812 KV load llm_response_cache with 10 records
+2026-01-03 18:19:44,244 - lightrag - INFO - [] Process 8812 doc status load doc_status with 3 records
+2026-01-03 18:19:50,952 - lightrag - INFO - [] Loaded graph from C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml with 62 nodes, 68 edges
+2026-01-03 18:19:50,982 - lightrag - INFO - [] Process 9000 KV load full_docs with 3 records
+2026-01-03 18:19:50,983 - lightrag - INFO - [] Process 9000 KV load text_chunks with 3 records
+2026-01-03 18:19:50,985 - lightrag - INFO - [] Process 9000 KV load full_entities with 3 records
+2026-01-03 18:19:50,986 - lightrag - INFO - [] Process 9000 KV load full_relations with 3 records
+2026-01-03 18:19:50,988 - lightrag - INFO - [] Process 9000 KV load entity_chunks with 62 records
+2026-01-03 18:19:50,989 - lightrag - INFO - [] Process 9000 KV load relation_chunks with 68 records
+2026-01-03 18:19:50,992 - lightrag - INFO - [] Process 9000 KV load llm_response_cache with 10 records
+2026-01-03 18:19:50,994 - lightrag - INFO - [] Process 9000 doc status load doc_status with 3 records
+2026-01-03 18:20:20,418 - lightrag - INFO - [] Loaded graph from C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml with 62 nodes, 68 edges
+2026-01-03 18:20:20,438 - lightrag - INFO - [] Process 124 KV load full_docs with 3 records
+2026-01-03 18:20:20,440 - lightrag - INFO - [] Process 124 KV load text_chunks with 3 records
+2026-01-03 18:20:20,442 - lightrag - INFO - [] Process 124 KV load full_entities with 3 records
+2026-01-03 18:20:20,444 - lightrag - INFO - [] Process 124 KV load full_relations with 3 records
+2026-01-03 18:20:20,445 - lightrag - INFO - [] Process 124 KV load entity_chunks with 62 records
+2026-01-03 18:20:20,447 - lightrag - INFO - [] Process 124 KV load relation_chunks with 68 records
+2026-01-03 18:20:20,451 - lightrag - INFO - [] Process 124 KV load llm_response_cache with 10 records
+2026-01-03 18:20:20,452 - lightrag - INFO - [] Process 124 doc status load doc_status with 3 records
+2026-01-03 18:20:35,117 - lightrag - INFO - [] Loaded graph from C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml with 62 nodes, 68 edges
+2026-01-03 18:20:35,142 - lightrag - INFO - [] Process 13300 KV load full_docs with 3 records
+2026-01-03 18:20:35,144 - lightrag - INFO - [] Process 13300 KV load text_chunks with 3 records
+2026-01-03 18:20:35,146 - lightrag - INFO - [] Process 13300 KV load full_entities with 3 records
+2026-01-03 18:20:35,150 - lightrag - INFO - [] Process 13300 KV load full_relations with 3 records
+2026-01-03 18:20:35,158 - lightrag - INFO - [] Process 13300 KV load entity_chunks with 62 records
+2026-01-03 18:20:35,162 - lightrag - INFO - [] Process 13300 KV load relation_chunks with 68 records
+2026-01-03 18:20:35,169 - lightrag - INFO - [] Process 13300 KV load llm_response_cache with 10 records
+2026-01-03 18:20:35,171 - lightrag - INFO - [] Process 13300 doc status load doc_status with 3 records
+2026-01-03 18:20:59,745 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2026-01-03 18:21:03,730 - lightrag - INFO -  == LLM cache == saving: hybrid:keywords:25bd46d2e6f8895edf40a4f0604c6375
+2026-01-03 18:21:03,730 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2026-01-03 18:21:06,796 - lightrag - INFO - Query nodes: Flood, Public release, Years passed (top_k:3, cosine:0.2)
+2026-01-03 18:21:09,506 - lightrag - INFO - Local query: 3 entites, 3 relations
+2026-01-03 18:21:09,507 - lightrag - INFO - Query edges: Timeline, Duration, Event sequencing (top_k:3, cosine:0.2)
+2026-01-03 18:21:12,413 - lightrag - INFO - Global query: 6 entites, 3 relations
+2026-01-03 18:21:12,413 - lightrag - INFO - Raw search results: 9 entities, 6 relations, 0 vector chunks
+2026-01-03 18:21:12,413 - lightrag - INFO - After truncation: 9 entities, 6 relations
+2026-01-03 18:21:12,413 - lightrag - INFO - Selecting 1 from 1 entity-related chunks by vector similarity
+2026-01-03 18:21:12,413 - lightrag - INFO - Find no additional relations-related chunks from 6 relations
+2026-01-03 18:21:12,426 - lightrag - INFO - Round-robin merged chunks: 1 -> 1 (deduplicated 0)
+2026-01-03 18:21:12,431 - lightrag - WARNING - Rerank is enabled but no rerank model is configured. Please set up a rerank model or set enable_rerank=False in query parameters.
+2026-01-03 18:21:12,433 - lightrag - INFO - Final context: 9 entities, 6 relations, 1 chunks
+2026-01-03 18:21:12,434 - lightrag - INFO - Final chunks S+F/O: E9/1
+2026-01-03 18:21:14,311 - lightrag - INFO -  == LLM cache == saving: hybrid:query:f200b81f86fb87a3c35cb607cf9aa0c9
+2026-01-03 18:29:28,368 - lightrag - INFO - [] Loaded graph from C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml with 62 nodes, 68 edges
+2026-01-03 18:29:28,402 - lightrag - INFO - [] Process 11916 KV load full_docs with 3 records
+2026-01-03 18:29:28,404 - lightrag - INFO - [] Process 11916 KV load text_chunks with 3 records
+2026-01-03 18:29:28,405 - lightrag - INFO - [] Process 11916 KV load full_entities with 3 records
+2026-01-03 18:29:28,407 - lightrag - INFO - [] Process 11916 KV load full_relations with 3 records
+2026-01-03 18:29:28,409 - lightrag - INFO - [] Process 11916 KV load entity_chunks with 62 records
+2026-01-03 18:29:28,411 - lightrag - INFO - [] Process 11916 KV load relation_chunks with 68 records
+2026-01-03 18:29:28,416 - lightrag - INFO - [] Process 11916 KV load llm_response_cache with 12 records
+2026-01-03 18:29:28,417 - lightrag - INFO - [] Process 11916 doc status load doc_status with 3 records
+2026-01-03 18:32:19,146 - lightrag - INFO - [] Loaded graph from C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml with 62 nodes, 68 edges
+2026-01-03 18:32:19,161 - lightrag - INFO - [] Process 15736 KV load full_docs with 3 records
+2026-01-03 18:32:19,162 - lightrag - INFO - [] Process 15736 KV load text_chunks with 3 records
+2026-01-03 18:32:19,164 - lightrag - INFO - [] Process 15736 KV load full_entities with 3 records
+2026-01-03 18:32:19,166 - lightrag - INFO - [] Process 15736 KV load full_relations with 3 records
+2026-01-03 18:32:19,168 - lightrag - INFO - [] Process 15736 KV load entity_chunks with 62 records
+2026-01-03 18:32:19,170 - lightrag - INFO - [] Process 15736 KV load relation_chunks with 68 records
+2026-01-03 18:32:19,174 - lightrag - INFO - [] Process 15736 KV load llm_response_cache with 12 records
+2026-01-03 18:32:19,175 - lightrag - INFO - [] Process 15736 doc status load doc_status with 3 records
+2026-01-03 18:33:48,602 - lightrag - INFO - [] Loaded graph from C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml with 62 nodes, 68 edges
+2026-01-03 18:33:48,632 - lightrag - INFO - [] Process 14512 KV load full_docs with 3 records
+2026-01-03 18:33:48,638 - lightrag - INFO - [] Process 14512 KV load text_chunks with 3 records
+2026-01-03 18:33:48,643 - lightrag - INFO - [] Process 14512 KV load full_entities with 3 records
+2026-01-03 18:33:48,645 - lightrag - INFO - [] Process 14512 KV load full_relations with 3 records
+2026-01-03 18:33:48,646 - lightrag - INFO - [] Process 14512 KV load entity_chunks with 62 records
+2026-01-03 18:33:48,648 - lightrag - INFO - [] Process 14512 KV load relation_chunks with 68 records
+2026-01-03 18:33:48,651 - lightrag - INFO - [] Process 14512 KV load llm_response_cache with 12 records
+2026-01-03 18:33:48,653 - lightrag - INFO - [] Process 14512 doc status load doc_status with 3 records
+2026-01-03 18:37:40,765 - lightrag - INFO - [] Loaded graph from C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml with 62 nodes, 68 edges
+2026-01-03 18:37:40,788 - lightrag - INFO - [] Process 4492 KV load full_docs with 3 records
+2026-01-03 18:37:40,789 - lightrag - INFO - [] Process 4492 KV load text_chunks with 3 records
+2026-01-03 18:37:40,790 - lightrag - INFO - [] Process 4492 KV load full_entities with 3 records
+2026-01-03 18:37:40,793 - lightrag - INFO - [] Process 4492 KV load full_relations with 3 records
+2026-01-03 18:37:40,795 - lightrag - INFO - [] Process 4492 KV load entity_chunks with 62 records
+2026-01-03 18:37:40,797 - lightrag - INFO - [] Process 4492 KV load relation_chunks with 68 records
+2026-01-03 18:37:40,799 - lightrag - INFO - [] Process 4492 KV load llm_response_cache with 12 records
+2026-01-03 18:37:40,800 - lightrag - INFO - [] Process 4492 doc status load doc_status with 3 records
+2026-01-03 18:39:28,875 - lightrag - INFO - [] Loaded graph from C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml with 62 nodes, 68 edges
+2026-01-03 18:39:28,894 - lightrag - INFO - [] Process 16460 KV load full_docs with 3 records
+2026-01-03 18:39:28,897 - lightrag - INFO - [] Process 16460 KV load text_chunks with 3 records
+2026-01-03 18:39:28,899 - lightrag - INFO - [] Process 16460 KV load full_entities with 3 records
+2026-01-03 18:39:28,900 - lightrag - INFO - [] Process 16460 KV load full_relations with 3 records
+2026-01-03 18:39:28,902 - lightrag - INFO - [] Process 16460 KV load entity_chunks with 62 records
+2026-01-03 18:39:28,905 - lightrag - INFO - [] Process 16460 KV load relation_chunks with 68 records
+2026-01-03 18:39:28,907 - lightrag - INFO - [] Process 16460 KV load llm_response_cache with 12 records
+2026-01-03 18:39:28,908 - lightrag - INFO - [] Process 16460 doc status load doc_status with 3 records
+2026-01-03 18:39:36,493 - lightrag - INFO - [] Loaded graph from C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml with 62 nodes, 68 edges
+2026-01-03 18:39:36,511 - lightrag - INFO - [] Process 10684 KV load full_docs with 3 records
+2026-01-03 18:39:36,512 - lightrag - INFO - [] Process 10684 KV load text_chunks with 3 records
+2026-01-03 18:39:36,514 - lightrag - INFO - [] Process 10684 KV load full_entities with 3 records
+2026-01-03 18:39:36,515 - lightrag - INFO - [] Process 10684 KV load full_relations with 3 records
+2026-01-03 18:39:36,517 - lightrag - INFO - [] Process 10684 KV load entity_chunks with 62 records
+2026-01-03 18:39:36,519 - lightrag - INFO - [] Process 10684 KV load relation_chunks with 68 records
+2026-01-03 18:39:36,523 - lightrag - INFO - [] Process 10684 KV load llm_response_cache with 12 records
+2026-01-03 18:39:36,524 - lightrag - INFO - [] Process 10684 doc status load doc_status with 3 records
+2026-01-03 18:42:23,564 - lightrag - INFO - [] Loaded graph from C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml with 62 nodes, 68 edges
+2026-01-03 18:42:23,590 - lightrag - INFO - [] Process 10612 KV load full_docs with 3 records
+2026-01-03 18:42:23,592 - lightrag - INFO - [] Process 10612 KV load text_chunks with 3 records
+2026-01-03 18:42:23,594 - lightrag - INFO - [] Process 10612 KV load full_entities with 3 records
+2026-01-03 18:42:23,595 - lightrag - INFO - [] Process 10612 KV load full_relations with 3 records
+2026-01-03 18:42:23,597 - lightrag - INFO - [] Process 10612 KV load entity_chunks with 62 records
+2026-01-03 18:42:23,599 - lightrag - INFO - [] Process 10612 KV load relation_chunks with 68 records
+2026-01-03 18:42:23,601 - lightrag - INFO - [] Process 10612 KV load llm_response_cache with 12 records
+2026-01-03 18:42:23,603 - lightrag - INFO - [] Process 10612 doc status load doc_status with 3 records
+2026-01-03 18:42:57,163 - lightrag - INFO - [] Loaded graph from C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml with 62 nodes, 68 edges
+2026-01-03 18:42:57,180 - lightrag - INFO - [] Process 15500 KV load full_docs with 3 records
+2026-01-03 18:42:57,181 - lightrag - INFO - [] Process 15500 KV load text_chunks with 3 records
+2026-01-03 18:42:57,182 - lightrag - INFO - [] Process 15500 KV load full_entities with 3 records
+2026-01-03 18:42:57,184 - lightrag - INFO - [] Process 15500 KV load full_relations with 3 records
+2026-01-03 18:42:57,185 - lightrag - INFO - [] Process 15500 KV load entity_chunks with 62 records
+2026-01-03 18:42:57,188 - lightrag - INFO - [] Process 15500 KV load relation_chunks with 68 records
+2026-01-03 18:42:57,191 - lightrag - INFO - [] Process 15500 KV load llm_response_cache with 12 records
+2026-01-03 18:42:57,192 - lightrag - INFO - [] Process 15500 doc status load doc_status with 3 records
+2026-01-03 18:45:53,525 - lightrag - INFO - [] Loaded graph from C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml with 62 nodes, 68 edges
+2026-01-03 18:45:53,538 - lightrag - INFO - [] Process 16584 KV load full_docs with 3 records
+2026-01-03 18:45:53,540 - lightrag - INFO - [] Process 16584 KV load text_chunks with 3 records
+2026-01-03 18:45:53,542 - lightrag - INFO - [] Process 16584 KV load full_entities with 3 records
+2026-01-03 18:45:53,544 - lightrag - INFO - [] Process 16584 KV load full_relations with 3 records
+2026-01-03 18:45:53,545 - lightrag - INFO - [] Process 16584 KV load entity_chunks with 62 records
+2026-01-03 18:45:53,546 - lightrag - INFO - [] Process 16584 KV load relation_chunks with 68 records
+2026-01-03 18:45:53,548 - lightrag - INFO - [] Process 16584 KV load llm_response_cache with 12 records
+2026-01-03 18:45:53,549 - lightrag - INFO - [] Process 16584 doc status load doc_status with 3 records
+2026-01-03 18:53:05,564 - lightrag - INFO - [] Loaded graph from C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml with 62 nodes, 68 edges
+2026-01-03 18:53:05,575 - lightrag - INFO - [] Process 14040 KV load full_docs with 3 records
+2026-01-03 18:53:05,576 - lightrag - INFO - [] Process 14040 KV load text_chunks with 3 records
+2026-01-03 18:53:05,577 - lightrag - INFO - [] Process 14040 KV load full_entities with 3 records
+2026-01-03 18:53:05,579 - lightrag - INFO - [] Process 14040 KV load full_relations with 3 records
+2026-01-03 18:53:05,581 - lightrag - INFO - [] Process 14040 KV load entity_chunks with 62 records
+2026-01-03 18:53:05,582 - lightrag - INFO - [] Process 14040 KV load relation_chunks with 68 records
+2026-01-03 18:53:05,585 - lightrag - INFO - [] Process 14040 KV load llm_response_cache with 12 records
+2026-01-03 18:53:05,586 - lightrag - INFO - [] Process 14040 doc status load doc_status with 3 records
+2026-01-03 18:53:48,849 - lightrag - INFO - [] Loaded graph from C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml with 62 nodes, 68 edges
+2026-01-03 18:53:48,863 - lightrag - INFO - [] Process 15628 KV load full_docs with 3 records
+2026-01-03 18:53:48,865 - lightrag - INFO - [] Process 15628 KV load text_chunks with 3 records
+2026-01-03 18:53:48,867 - lightrag - INFO - [] Process 15628 KV load full_entities with 3 records
+2026-01-03 18:53:48,868 - lightrag - INFO - [] Process 15628 KV load full_relations with 3 records
+2026-01-03 18:53:48,869 - lightrag - INFO - [] Process 15628 KV load entity_chunks with 62 records
+2026-01-03 18:53:48,871 - lightrag - INFO - [] Process 15628 KV load relation_chunks with 68 records
+2026-01-03 18:53:48,874 - lightrag - INFO - [] Process 15628 KV load llm_response_cache with 12 records
+2026-01-03 18:53:48,875 - lightrag - INFO - [] Process 15628 doc status load doc_status with 3 records
+2026-01-03 18:54:22,201 - lightrag - INFO - [] Loaded graph from C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml with 62 nodes, 68 edges
+2026-01-03 18:54:22,215 - lightrag - INFO - [] Process 17060 KV load full_docs with 3 records
+2026-01-03 18:54:22,216 - lightrag - INFO - [] Process 17060 KV load text_chunks with 3 records
+2026-01-03 18:54:22,218 - lightrag - INFO - [] Process 17060 KV load full_entities with 3 records
+2026-01-03 18:54:22,219 - lightrag - INFO - [] Process 17060 KV load full_relations with 3 records
+2026-01-03 18:54:22,221 - lightrag - INFO - [] Process 17060 KV load entity_chunks with 62 records
+2026-01-03 18:54:22,223 - lightrag - INFO - [] Process 17060 KV load relation_chunks with 68 records
+2026-01-03 18:54:22,225 - lightrag - INFO - [] Process 17060 KV load llm_response_cache with 12 records
+2026-01-03 18:54:22,226 - lightrag - INFO - [] Process 17060 doc status load doc_status with 3 records
+2026-01-03 18:56:49,338 - lightrag - INFO - [] Loaded graph from C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml with 62 nodes, 68 edges
+2026-01-03 18:56:49,356 - lightrag - INFO - [] Process 13084 KV load full_docs with 3 records
+2026-01-03 18:56:49,358 - lightrag - INFO - [] Process 13084 KV load text_chunks with 3 records
+2026-01-03 18:56:49,359 - lightrag - INFO - [] Process 13084 KV load full_entities with 3 records
+2026-01-03 18:56:49,361 - lightrag - INFO - [] Process 13084 KV load full_relations with 3 records
+2026-01-03 18:56:49,363 - lightrag - INFO - [] Process 13084 KV load entity_chunks with 62 records
+2026-01-03 18:56:49,364 - lightrag - INFO - [] Process 13084 KV load relation_chunks with 68 records
+2026-01-03 18:56:49,366 - lightrag - INFO - [] Process 13084 KV load llm_response_cache with 12 records
+2026-01-03 18:56:49,367 - lightrag - INFO - [] Process 13084 doc status load doc_status with 3 records
+2026-01-03 18:57:54,380 - lightrag - INFO - [] Loaded graph from C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml with 62 nodes, 68 edges
+2026-01-03 18:57:54,396 - lightrag - INFO - [] Process 16296 KV load full_docs with 3 records
+2026-01-03 18:57:54,398 - lightrag - INFO - [] Process 16296 KV load text_chunks with 3 records
+2026-01-03 18:57:54,400 - lightrag - INFO - [] Process 16296 KV load full_entities with 3 records
+2026-01-03 18:57:54,401 - lightrag - INFO - [] Process 16296 KV load full_relations with 3 records
+2026-01-03 18:57:54,402 - lightrag - INFO - [] Process 16296 KV load entity_chunks with 62 records
+2026-01-03 18:57:54,404 - lightrag - INFO - [] Process 16296 KV load relation_chunks with 68 records
+2026-01-03 18:57:54,408 - lightrag - INFO - [] Process 16296 KV load llm_response_cache with 12 records
+2026-01-03 18:57:54,409 - lightrag - INFO - [] Process 16296 doc status load doc_status with 3 records
+2026-01-03 18:59:29,511 - lightrag - INFO - [] Loaded graph from C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml with 62 nodes, 68 edges
+2026-01-03 18:59:29,530 - lightrag - INFO - [] Process 15992 KV load full_docs with 3 records
+2026-01-03 18:59:29,532 - lightrag - INFO - [] Process 15992 KV load text_chunks with 3 records
+2026-01-03 18:59:29,534 - lightrag - INFO - [] Process 15992 KV load full_entities with 3 records
+2026-01-03 18:59:29,536 - lightrag - INFO - [] Process 15992 KV load full_relations with 3 records
+2026-01-03 18:59:29,537 - lightrag - INFO - [] Process 15992 KV load entity_chunks with 62 records
+2026-01-03 18:59:29,540 - lightrag - INFO - [] Process 15992 KV load relation_chunks with 68 records
+2026-01-03 18:59:29,542 - lightrag - INFO - [] Process 15992 KV load llm_response_cache with 12 records
+2026-01-03 18:59:29,543 - lightrag - INFO - [] Process 15992 doc status load doc_status with 3 records
+2026-01-03 19:01:46,715 - lightrag - INFO - [] Loaded graph from C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml with 62 nodes, 68 edges
+2026-01-03 19:01:46,731 - lightrag - INFO - [] Process 14772 KV load full_docs with 3 records
+2026-01-03 19:01:46,732 - lightrag - INFO - [] Process 14772 KV load text_chunks with 3 records
+2026-01-03 19:01:46,734 - lightrag - INFO - [] Process 14772 KV load full_entities with 3 records
+2026-01-03 19:01:46,735 - lightrag - INFO - [] Process 14772 KV load full_relations with 3 records
+2026-01-03 19:01:46,737 - lightrag - INFO - [] Process 14772 KV load entity_chunks with 62 records
+2026-01-03 19:01:46,738 - lightrag - INFO - [] Process 14772 KV load relation_chunks with 68 records
+2026-01-03 19:01:46,742 - lightrag - INFO - [] Process 14772 KV load llm_response_cache with 12 records
+2026-01-03 19:01:46,743 - lightrag - INFO - [] Process 14772 doc status load doc_status with 3 records
+2026-01-03 19:02:06,229 - lightrag - INFO - [] Loaded graph from C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml with 62 nodes, 68 edges
+2026-01-03 19:02:06,244 - lightrag - INFO - [] Process 4432 KV load full_docs with 3 records
+2026-01-03 19:02:06,245 - lightrag - INFO - [] Process 4432 KV load text_chunks with 3 records
+2026-01-03 19:02:06,247 - lightrag - INFO - [] Process 4432 KV load full_entities with 3 records
+2026-01-03 19:02:06,248 - lightrag - INFO - [] Process 4432 KV load full_relations with 3 records
+2026-01-03 19:02:06,249 - lightrag - INFO - [] Process 4432 KV load entity_chunks with 62 records
+2026-01-03 19:02:06,251 - lightrag - INFO - [] Process 4432 KV load relation_chunks with 68 records
+2026-01-03 19:02:06,254 - lightrag - INFO - [] Process 4432 KV load llm_response_cache with 12 records
+2026-01-03 19:02:06,256 - lightrag - INFO - [] Process 4432 doc status load doc_status with 3 records
+2026-01-03 19:04:14,155 - lightrag - INFO - [] Loaded graph from C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml with 62 nodes, 68 edges
+2026-01-03 19:04:14,205 - lightrag - INFO - [] Process 316 KV load full_docs with 3 records
+2026-01-03 19:04:14,209 - lightrag - INFO - [] Process 316 KV load text_chunks with 3 records
+2026-01-03 19:04:14,237 - lightrag - INFO - [] Process 316 KV load full_entities with 3 records
+2026-01-03 19:04:14,240 - lightrag - INFO - [] Process 316 KV load full_relations with 3 records
+2026-01-03 19:04:14,243 - lightrag - INFO - [] Process 316 KV load entity_chunks with 62 records
+2026-01-03 19:04:14,245 - lightrag - INFO - [] Process 316 KV load relation_chunks with 68 records
+2026-01-03 19:04:14,247 - lightrag - INFO - [] Process 316 KV load llm_response_cache with 12 records
+2026-01-03 19:04:14,254 - lightrag - INFO - [] Process 316 doc status load doc_status with 3 records
+2026-01-03 19:04:40,630 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2026-01-03 19:04:43,929 - lightrag - INFO -  == LLM cache == saving: hybrid:keywords:afe46362d227376a6a379e6225420c89
+2026-01-03 19:04:43,929 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2026-01-03 19:04:46,067 - lightrag - INFO - Query nodes: CEO, Suryan Infra Group (top_k:3, cosine:0.2)
+2026-01-03 19:04:48,230 - lightrag - INFO - Local query: 3 entites, 6 relations
+2026-01-03 19:04:48,230 - lightrag - INFO - Query edges: Company leadership, Organizational structure (top_k:3, cosine:0.2)
+2026-01-03 19:04:50,379 - lightrag - INFO - Global query: 4 entites, 3 relations
+2026-01-03 19:04:50,379 - lightrag - INFO - Raw search results: 7 entities, 9 relations, 0 vector chunks
+2026-01-03 19:04:50,379 - lightrag - INFO - After truncation: 7 entities, 9 relations
+2026-01-03 19:04:50,379 - lightrag - INFO - Selecting 3 from 3 entity-related chunks by vector similarity
+2026-01-03 19:04:50,393 - lightrag - INFO - Find no additional relations-related chunks from 9 relations
+2026-01-03 19:04:50,395 - lightrag - INFO - Round-robin merged chunks: 3 -> 3 (deduplicated 0)
+2026-01-03 19:04:50,400 - lightrag - WARNING - Rerank is enabled but no rerank model is configured. Please set up a rerank model or set enable_rerank=False in query parameters.
+2026-01-03 19:04:50,404 - lightrag - INFO - Final context: 7 entities, 9 relations, 3 chunks
+2026-01-03 19:04:50,404 - lightrag - INFO - Final chunks S+F/O: E3/1 E4/2 E3/3
+2026-01-03 19:04:50,713 - lightrag - ERROR - LLM func: Error in decorated function for task 2817512097344_2582983.687: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash-lite\nPlease retry in 8.741954381s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash-lite'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '8s'}]}}
+2026-01-03 19:04:50,730 - lightrag - ERROR - Query failed: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash-lite\nPlease retry in 8.741954381s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash-lite'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '8s'}]}}
+2026-01-03 19:05:49,018 - lightrag - INFO - [] Loaded graph from C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml with 62 nodes, 68 edges
+2026-01-03 19:05:49,051 - lightrag - INFO - [] Process 2780 KV load full_docs with 3 records
+2026-01-03 19:05:49,054 - lightrag - INFO - [] Process 2780 KV load text_chunks with 3 records
+2026-01-03 19:05:49,056 - lightrag - INFO - [] Process 2780 KV load full_entities with 3 records
+2026-01-03 19:05:49,057 - lightrag - INFO - [] Process 2780 KV load full_relations with 3 records
+2026-01-03 19:05:49,058 - lightrag - INFO - [] Process 2780 KV load entity_chunks with 62 records
+2026-01-03 19:05:49,060 - lightrag - INFO - [] Process 2780 KV load relation_chunks with 68 records
+2026-01-03 19:05:49,064 - lightrag - INFO - [] Process 2780 KV load llm_response_cache with 12 records
+2026-01-03 19:05:49,065 - lightrag - INFO - [] Process 2780 doc status load doc_status with 3 records
+2026-01-03 19:06:13,067 - lightrag - INFO - [] Loaded graph from C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml with 62 nodes, 68 edges
+2026-01-03 19:06:13,096 - lightrag - INFO - [] Process 16336 KV load full_docs with 3 records
+2026-01-03 19:06:13,098 - lightrag - INFO - [] Process 16336 KV load text_chunks with 3 records
+2026-01-03 19:06:13,099 - lightrag - INFO - [] Process 16336 KV load full_entities with 3 records
+2026-01-03 19:06:13,101 - lightrag - INFO - [] Process 16336 KV load full_relations with 3 records
+2026-01-03 19:06:13,102 - lightrag - INFO - [] Process 16336 KV load entity_chunks with 62 records
+2026-01-03 19:06:13,104 - lightrag - INFO - [] Process 16336 KV load relation_chunks with 68 records
+2026-01-03 19:06:13,107 - lightrag - INFO - [] Process 16336 KV load llm_response_cache with 12 records
+2026-01-03 19:06:13,108 - lightrag - INFO - [] Process 16336 doc status load doc_status with 3 records
+2026-01-03 19:06:23,118 - lightrag - INFO - [] Loaded graph from C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml with 62 nodes, 68 edges
+2026-01-03 19:06:23,140 - lightrag - INFO - [] Process 16536 KV load full_docs with 3 records
+2026-01-03 19:06:23,142 - lightrag - INFO - [] Process 16536 KV load text_chunks with 3 records
+2026-01-03 19:06:23,143 - lightrag - INFO - [] Process 16536 KV load full_entities with 3 records
+2026-01-03 19:06:23,145 - lightrag - INFO - [] Process 16536 KV load full_relations with 3 records
+2026-01-03 19:06:23,146 - lightrag - INFO - [] Process 16536 KV load entity_chunks with 62 records
+2026-01-03 19:06:23,149 - lightrag - INFO - [] Process 16536 KV load relation_chunks with 68 records
+2026-01-03 19:06:23,152 - lightrag - INFO - [] Process 16536 KV load llm_response_cache with 12 records
+2026-01-03 19:06:23,153 - lightrag - INFO - [] Process 16536 doc status load doc_status with 3 records
+2026-01-03 19:09:24,310 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2026-01-03 19:09:26,725 - lightrag - ERROR - LLM func: Error in decorated function for task 2102872360704_2583257.593: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash-lite\nPlease retry in 32.815726571s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-2.5-flash-lite', 'location': 'global'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '32s'}]}}
+2026-01-03 19:09:26,742 - lightrag - ERROR - Query failed: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash-lite\nPlease retry in 32.815726571s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'model': 'gemini-2.5-flash-lite', 'location': 'global'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '32s'}]}}
+2026-01-03 19:11:31,762 - lightrag - INFO - [] Loaded graph from C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml with 62 nodes, 68 edges
+2026-01-03 19:11:31,783 - lightrag - INFO - [] Process 3172 KV load full_docs with 3 records
+2026-01-03 19:11:31,785 - lightrag - INFO - [] Process 3172 KV load text_chunks with 3 records
+2026-01-03 19:11:31,786 - lightrag - INFO - [] Process 3172 KV load full_entities with 3 records
+2026-01-03 19:11:31,787 - lightrag - INFO - [] Process 3172 KV load full_relations with 3 records
+2026-01-03 19:11:31,789 - lightrag - INFO - [] Process 3172 KV load entity_chunks with 62 records
+2026-01-03 19:11:31,790 - lightrag - INFO - [] Process 3172 KV load relation_chunks with 68 records
+2026-01-03 19:11:31,793 - lightrag - INFO - [] Process 3172 KV load llm_response_cache with 12 records
+2026-01-03 19:11:31,794 - lightrag - INFO - [] Process 3172 doc status load doc_status with 3 records
+2026-01-03 19:13:32,368 - lightrag - INFO - [] Loaded graph from C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml with 62 nodes, 68 edges
+2026-01-03 19:13:32,389 - lightrag - INFO - [] Process 13136 KV load full_docs with 3 records
+2026-01-03 19:13:32,391 - lightrag - INFO - [] Process 13136 KV load text_chunks with 3 records
+2026-01-03 19:13:32,393 - lightrag - INFO - [] Process 13136 KV load full_entities with 3 records
+2026-01-03 19:13:32,394 - lightrag - INFO - [] Process 13136 KV load full_relations with 3 records
+2026-01-03 19:13:32,396 - lightrag - INFO - [] Process 13136 KV load entity_chunks with 62 records
+2026-01-03 19:13:32,397 - lightrag - INFO - [] Process 13136 KV load relation_chunks with 68 records
+2026-01-03 19:13:32,400 - lightrag - INFO - [] Process 13136 KV load llm_response_cache with 12 records
+2026-01-03 19:13:32,401 - lightrag - INFO - [] Process 13136 doc status load doc_status with 3 records
+2026-01-03 19:14:31,887 - lightrag - INFO - [] Loaded graph from C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml with 62 nodes, 68 edges
+2026-01-03 19:14:31,917 - lightrag - INFO - [] Process 8084 KV load full_docs with 3 records
+2026-01-03 19:14:31,920 - lightrag - INFO - [] Process 8084 KV load text_chunks with 3 records
+2026-01-03 19:14:31,922 - lightrag - INFO - [] Process 8084 KV load full_entities with 3 records
+2026-01-03 19:14:31,924 - lightrag - INFO - [] Process 8084 KV load full_relations with 3 records
+2026-01-03 19:14:31,926 - lightrag - INFO - [] Process 8084 KV load entity_chunks with 62 records
+2026-01-03 19:14:31,929 - lightrag - INFO - [] Process 8084 KV load relation_chunks with 68 records
+2026-01-03 19:14:31,933 - lightrag - INFO - [] Process 8084 KV load llm_response_cache with 12 records
+2026-01-03 19:14:31,936 - lightrag - INFO - [] Process 8084 doc status load doc_status with 3 records
+2026-01-03 19:15:59,600 - lightrag - INFO - [] Loaded graph from C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml with 62 nodes, 68 edges
+2026-01-03 19:15:59,615 - lightrag - INFO - [] Process 16324 KV load full_docs with 3 records
+2026-01-03 19:15:59,616 - lightrag - INFO - [] Process 16324 KV load text_chunks with 3 records
+2026-01-03 19:15:59,618 - lightrag - INFO - [] Process 16324 KV load full_entities with 3 records
+2026-01-03 19:15:59,619 - lightrag - INFO - [] Process 16324 KV load full_relations with 3 records
+2026-01-03 19:15:59,621 - lightrag - INFO - [] Process 16324 KV load entity_chunks with 62 records
+2026-01-03 19:15:59,622 - lightrag - INFO - [] Process 16324 KV load relation_chunks with 68 records
+2026-01-03 19:15:59,626 - lightrag - INFO - [] Process 16324 KV load llm_response_cache with 12 records
+2026-01-03 19:15:59,627 - lightrag - INFO - [] Process 16324 doc status load doc_status with 3 records
+2026-01-03 19:16:27,882 - lightrag - INFO - [] Loaded graph from C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml with 62 nodes, 68 edges
+2026-01-03 19:16:27,898 - lightrag - INFO - [] Process 15704 KV load full_docs with 3 records
+2026-01-03 19:16:27,900 - lightrag - INFO - [] Process 15704 KV load text_chunks with 3 records
+2026-01-03 19:16:27,902 - lightrag - INFO - [] Process 15704 KV load full_entities with 3 records
+2026-01-03 19:16:27,903 - lightrag - INFO - [] Process 15704 KV load full_relations with 3 records
+2026-01-03 19:16:27,904 - lightrag - INFO - [] Process 15704 KV load entity_chunks with 62 records
+2026-01-03 19:16:27,906 - lightrag - INFO - [] Process 15704 KV load relation_chunks with 68 records
+2026-01-03 19:16:27,909 - lightrag - INFO - [] Process 15704 KV load llm_response_cache with 12 records
+2026-01-03 19:16:27,911 - lightrag - INFO - [] Process 15704 doc status load doc_status with 3 records
+2026-01-03 19:17:31,488 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2026-01-03 19:17:34,610 - lightrag - INFO - Query nodes: Flood, Public release, Years passed (top_k:3, cosine:0.2)
+2026-01-03 19:17:37,473 - lightrag - INFO - Local query: 3 entites, 3 relations
+2026-01-03 19:17:37,473 - lightrag - INFO - Query edges: Timeline, Duration, Event sequencing (top_k:3, cosine:0.2)
+2026-01-03 19:17:40,421 - lightrag - INFO - Global query: 6 entites, 3 relations
+2026-01-03 19:17:40,421 - lightrag - INFO - Raw search results: 9 entities, 6 relations, 0 vector chunks
+2026-01-03 19:17:40,457 - lightrag - INFO - After truncation: 9 entities, 6 relations
+2026-01-03 19:17:40,458 - lightrag - INFO - Selecting 1 from 1 entity-related chunks by vector similarity
+2026-01-03 19:17:40,459 - lightrag - INFO - Find no additional relations-related chunks from 6 relations
+2026-01-03 19:17:40,459 - lightrag - INFO - Round-robin merged chunks: 1 -> 1 (deduplicated 0)
+2026-01-03 19:17:40,461 - lightrag - WARNING - Rerank is enabled but no rerank model is configured. Please set up a rerank model or set enable_rerank=False in query parameters.
+2026-01-03 19:17:40,464 - lightrag - INFO - Final context: 9 entities, 6 relations, 1 chunks
+2026-01-03 19:17:40,464 - lightrag - INFO - Final chunks S+F/O: E9/1
+2026-01-03 19:17:40,474 - lightrag - INFO -  == LLM cache == Query cache hit, using cached response as query result
+2026-01-03 19:18:03,614 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2026-01-03 19:18:06,758 - lightrag - ERROR - LLM func: Error in decorated function for task 2324147589888_2583776.875: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash-lite\nPlease retry in 52.841153836s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash-lite'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '52s'}]}}
+2026-01-03 19:18:06,758 - lightrag - ERROR - Query failed: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash-lite\nPlease retry in 52.841153836s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash-lite'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '52s'}]}}
+2026-01-03 19:18:50,111 - lightrag - ERROR - LLM func: Error in decorated function for task 2324147597568_2583822.484: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash-lite\nPlease retry in 9.518618509s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash-lite'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '9s'}]}}
+2026-01-03 19:18:50,111 - lightrag - ERROR - Query failed: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash-lite\nPlease retry in 9.518618509s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash-lite'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '9s'}]}}
+2026-01-03 19:25:45,565 - lightrag - INFO - [] Loaded graph from C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml with 62 nodes, 68 edges
+2026-01-03 19:25:45,582 - lightrag - INFO - [] Process 9492 KV load full_docs with 3 records
+2026-01-03 19:25:45,584 - lightrag - INFO - [] Process 9492 KV load text_chunks with 3 records
+2026-01-03 19:25:45,585 - lightrag - INFO - [] Process 9492 KV load full_entities with 3 records
+2026-01-03 19:25:45,587 - lightrag - INFO - [] Process 9492 KV load full_relations with 3 records
+2026-01-03 19:25:45,588 - lightrag - INFO - [] Process 9492 KV load entity_chunks with 62 records
+2026-01-03 19:25:45,590 - lightrag - INFO - [] Process 9492 KV load relation_chunks with 68 records
+2026-01-03 19:25:45,593 - lightrag - INFO - [] Process 9492 KV load llm_response_cache with 12 records
+2026-01-03 19:25:45,594 - lightrag - INFO - [] Process 9492 doc status load doc_status with 3 records
+2026-01-03 19:26:43,903 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2026-01-03 19:26:46,760 - lightrag - ERROR - LLM func: Error in decorated function for task 2696683177920_2584297.078: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash-lite\nPlease retry in 12.891262296s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash-lite'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '12s'}]}}
+2026-01-03 19:26:46,760 - lightrag - ERROR - Query failed: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-2.5-flash-lite\nPlease retry in 12.891262296s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash-lite'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '12s'}]}}
+2026-01-03 19:27:36,713 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2026-01-03 19:27:39,432 - lightrag - INFO - Query nodes: Flood, Public release, Years passed (top_k:3, cosine:0.2)
+2026-01-03 19:27:42,191 - lightrag - INFO - Local query: 3 entites, 3 relations
+2026-01-03 19:27:42,191 - lightrag - INFO - Query edges: Timeline, Duration, Event sequencing (top_k:3, cosine:0.2)
+2026-01-03 19:27:44,913 - lightrag - INFO - Global query: 6 entites, 3 relations
+2026-01-03 19:27:44,914 - lightrag - INFO - Raw search results: 9 entities, 6 relations, 0 vector chunks
+2026-01-03 19:27:44,916 - lightrag - INFO - After truncation: 9 entities, 6 relations
+2026-01-03 19:27:44,917 - lightrag - INFO - Selecting 1 from 1 entity-related chunks by vector similarity
+2026-01-03 19:27:44,918 - lightrag - INFO - Find no additional relations-related chunks from 6 relations
+2026-01-03 19:27:44,919 - lightrag - INFO - Round-robin merged chunks: 1 -> 1 (deduplicated 0)
+2026-01-03 19:27:44,921 - lightrag - WARNING - Rerank is enabled but no rerank model is configured. Please set up a rerank model or set enable_rerank=False in query parameters.
+2026-01-03 19:27:44,926 - lightrag - INFO - Final context: 9 entities, 6 relations, 1 chunks
+2026-01-03 19:27:44,927 - lightrag - INFO - Final chunks S+F/O: E9/1
+2026-01-03 19:27:44,932 - lightrag - INFO -  == LLM cache == Query cache hit, using cached response as query result
+2026-01-03 19:32:20,299 - lightrag - ERROR - LLM func: Error in decorated function for task 2696683784320_2584632.953: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key expired. Please renew the API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key expired. Please renew the API key.'}]}}
+2026-01-03 19:32:20,299 - lightrag - ERROR - Query failed: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key expired. Please renew the API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key expired. Please renew the API key.'}]}}
+2026-01-03 19:33:31,138 - lightrag - ERROR - LLM func: Error in decorated function for task 2696683783936_2584703.515: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key expired. Please renew the API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key expired. Please renew the API key.'}]}}
+2026-01-03 19:33:31,138 - lightrag - ERROR - Query failed: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key expired. Please renew the API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key expired. Please renew the API key.'}]}}
+2026-01-03 19:37:12,009 - lightrag - ERROR - LLM func: Error in decorated function for task 2696683789120_2584924.25: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key expired. Please renew the API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key expired. Please renew the API key.'}]}}
+2026-01-03 19:37:12,010 - lightrag - ERROR - Query failed: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key expired. Please renew the API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key expired. Please renew the API key.'}]}}
+2026-01-03 19:41:10,259 - lightrag - ERROR - LLM func: Error in decorated function for task 2696683789312_2585162.265: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key expired. Please renew the API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key expired. Please renew the API key.'}]}}
+2026-01-03 19:41:10,260 - lightrag - ERROR - Query failed: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key expired. Please renew the API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key expired. Please renew the API key.'}]}}
+2026-01-03 19:46:41,889 - lightrag - ERROR - LLM func: Error in decorated function for task 2696683787008_2585494.187: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key expired. Please renew the API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key expired. Please renew the API key.'}]}}
+2026-01-03 19:46:41,889 - lightrag - ERROR - Query failed: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'API key expired. Please renew the API key.', 'status': 'INVALID_ARGUMENT', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'API_KEY_INVALID', 'domain': 'googleapis.com', 'metadata': {'service': 'generativelanguage.googleapis.com'}}, {'@type': 'type.googleapis.com/google.rpc.LocalizedMessage', 'locale': 'en-US', 'message': 'API key expired. Please renew the API key.'}]}}
+2026-01-03 19:49:24,310 - lightrag - INFO - [] Loaded graph from C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml with 62 nodes, 68 edges
+2026-01-03 19:49:24,373 - lightrag - INFO - [] Process 17384 KV load full_docs with 3 records
+2026-01-03 19:49:24,376 - lightrag - INFO - [] Process 17384 KV load text_chunks with 3 records
+2026-01-03 19:49:24,384 - lightrag - INFO - [] Process 17384 KV load full_entities with 3 records
+2026-01-03 19:49:24,390 - lightrag - INFO - [] Process 17384 KV load full_relations with 3 records
+2026-01-03 19:49:24,392 - lightrag - INFO - [] Process 17384 KV load entity_chunks with 62 records
+2026-01-03 19:49:24,396 - lightrag - INFO - [] Process 17384 KV load relation_chunks with 68 records
+2026-01-03 19:49:24,406 - lightrag - INFO - [] Process 17384 KV load llm_response_cache with 12 records
+2026-01-03 19:49:24,409 - lightrag - INFO - [] Process 17384 doc status load doc_status with 3 records
+2026-01-03 19:56:07,429 - lightrag - INFO - [] Loaded graph from C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml with 62 nodes, 68 edges
+2026-01-03 19:56:07,526 - lightrag - INFO - [] Process 6036 KV load full_docs with 3 records
+2026-01-03 19:56:07,531 - lightrag - INFO - [] Process 6036 KV load text_chunks with 3 records
+2026-01-03 19:56:07,538 - lightrag - INFO - [] Process 6036 KV load full_entities with 3 records
+2026-01-03 19:56:07,544 - lightrag - INFO - [] Process 6036 KV load full_relations with 3 records
+2026-01-03 19:56:07,555 - lightrag - INFO - [] Process 6036 KV load entity_chunks with 62 records
+2026-01-03 19:56:07,562 - lightrag - INFO - [] Process 6036 KV load relation_chunks with 68 records
+2026-01-03 19:56:07,575 - lightrag - INFO - [] Process 6036 KV load llm_response_cache with 12 records
+2026-01-03 19:56:07,580 - lightrag - INFO - [] Process 6036 doc status load doc_status with 3 records
+2026-01-03 19:57:30,057 - lightrag - INFO - [] Loaded graph from C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml with 62 nodes, 68 edges
+2026-01-03 19:57:30,076 - lightrag - INFO - [] Process 1488 KV load full_docs with 3 records
+2026-01-03 19:57:30,077 - lightrag - INFO - [] Process 1488 KV load text_chunks with 3 records
+2026-01-03 19:57:30,079 - lightrag - INFO - [] Process 1488 KV load full_entities with 3 records
+2026-01-03 19:57:30,080 - lightrag - INFO - [] Process 1488 KV load full_relations with 3 records
+2026-01-03 19:57:30,083 - lightrag - INFO - [] Process 1488 KV load entity_chunks with 62 records
+2026-01-03 19:57:30,084 - lightrag - INFO - [] Process 1488 KV load relation_chunks with 68 records
+2026-01-03 19:57:30,085 - lightrag - INFO - [] Process 1488 KV load llm_response_cache with 12 records
+2026-01-03 19:57:30,085 - lightrag - INFO - [] Process 1488 doc status load doc_status with 3 records
+2026-01-03 19:57:36,261 - lightrag - INFO - [] Loaded graph from C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml with 62 nodes, 68 edges
+2026-01-03 19:57:36,291 - lightrag - INFO - [] Process 4704 KV load full_docs with 3 records
+2026-01-03 19:57:36,293 - lightrag - INFO - [] Process 4704 KV load text_chunks with 3 records
+2026-01-03 19:57:36,295 - lightrag - INFO - [] Process 4704 KV load full_entities with 3 records
+2026-01-03 19:57:36,296 - lightrag - INFO - [] Process 4704 KV load full_relations with 3 records
+2026-01-03 19:57:36,298 - lightrag - INFO - [] Process 4704 KV load entity_chunks with 62 records
+2026-01-03 19:57:36,300 - lightrag - INFO - [] Process 4704 KV load relation_chunks with 68 records
+2026-01-03 19:57:36,304 - lightrag - INFO - [] Process 4704 KV load llm_response_cache with 12 records
+2026-01-03 19:57:36,305 - lightrag - INFO - [] Process 4704 doc status load doc_status with 3 records
+2026-01-03 19:58:06,848 - lightrag - INFO - [] Loaded graph from C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml with 62 nodes, 68 edges
+2026-01-03 19:58:06,861 - lightrag - INFO - [] Process 12232 KV load full_docs with 3 records
+2026-01-03 19:58:06,861 - lightrag - INFO - [] Process 12232 KV load text_chunks with 3 records
+2026-01-03 19:58:06,868 - lightrag - INFO - [] Process 12232 KV load full_entities with 3 records
+2026-01-03 19:58:06,871 - lightrag - INFO - [] Process 12232 KV load full_relations with 3 records
+2026-01-03 19:58:06,873 - lightrag - INFO - [] Process 12232 KV load entity_chunks with 62 records
+2026-01-03 19:58:06,876 - lightrag - INFO - [] Process 12232 KV load relation_chunks with 68 records
+2026-01-03 19:58:06,879 - lightrag - INFO - [] Process 12232 KV load llm_response_cache with 12 records
+2026-01-03 19:58:06,880 - lightrag - INFO - [] Process 12232 doc status load doc_status with 3 records
+2026-01-03 19:58:40,251 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2026-01-03 19:58:43,602 - lightrag - INFO -  == LLM cache == saving: hybrid:keywords:fba2f9ab6c1c858731fce41daf32c069
+2026-01-03 19:58:43,604 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2026-01-03 19:58:46,837 - lightrag - INFO - Query nodes: Notebook, Banyan tree, Flood (top_k:3, cosine:0.2)
+2026-01-03 19:58:49,536 - lightrag - INFO - Local query: 3 entites, 6 relations
+2026-01-03 19:58:49,536 - lightrag - INFO - Query edges: Interconnections, Relationship, Causality (top_k:3, cosine:0.2)
+2026-01-03 19:58:52,436 - lightrag - INFO - Global query: 6 entites, 3 relations
+2026-01-03 19:58:52,436 - lightrag - INFO - Raw search results: 8 entities, 8 relations, 0 vector chunks
+2026-01-03 19:58:52,436 - lightrag - INFO - After truncation: 8 entities, 8 relations
+2026-01-03 19:58:52,457 - lightrag - INFO - Selecting 1 from 1 entity-related chunks by vector similarity
+2026-01-03 19:58:52,458 - lightrag - INFO - Find no additional relations-related chunks from 8 relations
+2026-01-03 19:58:52,459 - lightrag - INFO - Round-robin merged chunks: 1 -> 1 (deduplicated 0)
+2026-01-03 19:58:52,462 - lightrag - WARNING - Rerank is enabled but no rerank model is configured. Please set up a rerank model or set enable_rerank=False in query parameters.
+2026-01-03 19:58:52,464 - lightrag - INFO - Final context: 8 entities, 8 relations, 1 chunks
+2026-01-03 19:58:52,465 - lightrag - INFO - Final chunks S+F/O: E8/1
+2026-01-03 19:58:54,522 - lightrag - INFO -  == LLM cache == saving: hybrid:query:342e00ad0dc3fb4c011adaf0a08e3176
+2026-01-03 20:00:24,710 - lightrag - INFO - [] Loaded graph from C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml with 62 nodes, 68 edges
+2026-01-03 20:00:24,726 - lightrag - INFO - [] Process 15696 KV load full_docs with 3 records
+2026-01-03 20:00:24,728 - lightrag - INFO - [] Process 15696 KV load text_chunks with 3 records
+2026-01-03 20:00:24,729 - lightrag - INFO - [] Process 15696 KV load full_entities with 3 records
+2026-01-03 20:00:24,731 - lightrag - INFO - [] Process 15696 KV load full_relations with 3 records
+2026-01-03 20:00:24,732 - lightrag - INFO - [] Process 15696 KV load entity_chunks with 62 records
+2026-01-03 20:00:24,734 - lightrag - INFO - [] Process 15696 KV load relation_chunks with 68 records
+2026-01-03 20:00:24,737 - lightrag - INFO - [] Process 15696 KV load llm_response_cache with 14 records
+2026-01-03 20:00:24,738 - lightrag - INFO - [] Process 15696 doc status load doc_status with 3 records
+2026-01-03 20:00:50,388 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2026-01-03 20:00:54,519 - lightrag - INFO -  == LLM cache == saving: hybrid:keywords:afe46362d227376a6a379e6225420c89
+2026-01-03 20:00:54,522 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2026-01-03 20:00:57,726 - lightrag - INFO - Query nodes: CEO, Suryan Infra Group (top_k:3, cosine:0.2)
+2026-01-03 20:01:00,610 - lightrag - INFO - Local query: 3 entites, 6 relations
+2026-01-03 20:01:00,610 - lightrag - INFO - Query edges: Leadership, Organizational structure, Company information (top_k:3, cosine:0.2)
+2026-01-03 20:01:03,038 - lightrag - INFO - Global query: 4 entites, 3 relations
+2026-01-03 20:01:03,038 - lightrag - INFO - Raw search results: 7 entities, 9 relations, 0 vector chunks
+2026-01-03 20:01:03,056 - lightrag - INFO - After truncation: 7 entities, 9 relations
+2026-01-03 20:01:03,060 - lightrag - INFO - Selecting 3 from 3 entity-related chunks by vector similarity
+2026-01-03 20:01:03,063 - lightrag - INFO - Find no additional relations-related chunks from 9 relations
+2026-01-03 20:01:03,063 - lightrag - INFO - Round-robin merged chunks: 3 -> 3 (deduplicated 0)
+2026-01-03 20:01:03,076 - lightrag - WARNING - Rerank is enabled but no rerank model is configured. Please set up a rerank model or set enable_rerank=False in query parameters.
+2026-01-03 20:01:03,080 - lightrag - INFO - Final context: 7 entities, 9 relations, 3 chunks
+2026-01-03 20:01:03,081 - lightrag - INFO - Final chunks S+F/O: E3/1 E4/2 E3/3
+2026-01-03 20:01:04,589 - lightrag - INFO -  == LLM cache == saving: hybrid:query:8ea7515b766ab36b059cb3f9cefa82ab
+2026-01-03 20:01:49,555 - lightrag - INFO -  == LLM cache == saving: hybrid:keywords:8462a71467d57c54b99715d63acb9c6e
+2026-01-03 20:01:52,443 - lightrag - INFO - Query nodes: Suryan Infra Group (top_k:3, cosine:0.2)
+2026-01-03 20:01:55,322 - lightrag - INFO - Local query: 3 entites, 6 relations
+2026-01-03 20:01:55,322 - lightrag - INFO - Query edges: Investigation, Sequence of events (top_k:3, cosine:0.2)
+2026-01-03 20:01:58,507 - lightrag - INFO - Global query: 3 entites, 3 relations
+2026-01-03 20:01:58,507 - lightrag - INFO - Raw search results: 5 entities, 7 relations, 0 vector chunks
+2026-01-03 20:01:58,507 - lightrag - INFO - After truncation: 5 entities, 7 relations
+2026-01-03 20:01:58,507 - lightrag - INFO - Selecting 1 from 1 entity-related chunks by vector similarity
+2026-01-03 20:01:58,507 - lightrag - INFO - Find no additional relations-related chunks from 7 relations
+2026-01-03 20:01:58,517 - lightrag - INFO - Round-robin merged chunks: 1 -> 1 (deduplicated 0)
+2026-01-03 20:01:58,525 - lightrag - WARNING - Rerank is enabled but no rerank model is configured. Please set up a rerank model or set enable_rerank=False in query parameters.
+2026-01-03 20:01:58,530 - lightrag - INFO - Final context: 5 entities, 7 relations, 1 chunks
+2026-01-03 20:01:58,531 - lightrag - INFO - Final chunks S+F/O: E5/1
+2026-01-03 20:02:01,393 - lightrag - INFO -  == LLM cache == saving: hybrid:query:3ab516734cf40ae440cb23a37c7d03e2
+2026-01-03 20:20:29,430 - lightrag - INFO - [] Loaded graph from C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml with 62 nodes, 68 edges
+2026-01-03 20:20:30,037 - lightrag - INFO - [] Process 14104 KV load full_docs with 3 records
+2026-01-03 20:20:30,066 - lightrag - INFO - [] Process 14104 KV load text_chunks with 3 records
+2026-01-03 20:20:30,071 - lightrag - INFO - [] Process 14104 KV load full_entities with 3 records
+2026-01-03 20:20:30,179 - lightrag - INFO - [] Process 14104 KV load full_relations with 3 records
+2026-01-03 20:20:30,328 - lightrag - INFO - [] Process 14104 KV load entity_chunks with 62 records
+2026-01-03 20:20:30,440 - lightrag - INFO - [] Process 14104 KV load relation_chunks with 68 records
+2026-01-03 20:20:30,533 - lightrag - INFO - [] Process 14104 KV load llm_response_cache with 18 records
+2026-01-03 20:20:30,620 - lightrag - INFO - [] Process 14104 doc status load doc_status with 3 records
+2026-01-03 20:24:04,076 - lightrag - INFO - Processing 1 document(s)
+2026-01-03 20:24:04,077 - lightrag - INFO - Extracting stage 1/1: unknown_source
+2026-01-03 20:24:04,078 - lightrag - INFO - Processing d-id: doc-5abc7cc09df73ceafe27c7e348148e43
+2026-01-03 20:24:04,101 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2026-01-03 20:24:07,411 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2026-01-03 20:24:19,386 - lightrag - INFO -  == LLM cache == saving: default:extract:9ad03a18577003d487d8fb42f8a4e253
+2026-01-03 20:24:23,050 - lightrag - ERROR - LLM func: Error in decorated function for task 2076631296768_2587752.281: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-01-03 20:24:23,051 - lightrag - ERROR - Failed to extract entities and relationships: C[1/1]: chunk-5abc7cc09df73ceafe27c7e348148e43: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}} (Original exception could not be reconstructed: APIError.__init__() missing 1 required positional argument: 'response_json')
+2026-01-03 20:24:23,087 - lightrag - ERROR - Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\operate.py", line 2962, in _process_with_semaphore
+    return await _process_single_content(chunk)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\operate.py", line 2873, in _process_single_content
+    glean_result, timestamp = await use_llm_func_with_cache(
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\utils.py", line 2029, in use_llm_func_with_cache
+    res: str = await use_llm_func(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\utils.py", line 1016, in wait_func
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\utils.py", line 720, in worker
+    result = await asyncio.wait_for(
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python311\Lib\asyncio\tasks.py", line 489, in wait_for
+    return fut.result()
+           ^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\llm\gemini.py", line 446, in gemini_model_complete
+    return await gemini_complete_if_cache(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\tenacity\asyncio\__init__.py", line 189, in async_wrapped
+    return await copy(fn, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\tenacity\asyncio\__init__.py", line 111, in __call__
+    do = await self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\tenacity\asyncio\__init__.py", line 153, in iter
+    result = await action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\tenacity\_utils.py", line 99, in inner
+    return call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\tenacity\__init__.py", line 400, in <lambda>
+    self._add_action_func(lambda rs: rs.outcome.result())
+                                     ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\tenacity\asyncio\__init__.py", line 114, in __call__
+    result = await fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\llm\gemini.py", line 386, in gemini_complete_if_cache
+    response = await asyncio.to_thread(_call_model)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python311\Lib\asyncio\threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\llm\gemini.py", line 282, in _call_model
+    return client.models.generate_content(**request_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\google\genai\models.py", line 5203, in generate_content
+    response = self._generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\google\genai\models.py", line 3985, in _generate_content
+    response = self._api_client.request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\google\genai\_api_client.py", line 1388, in request
+    response = self._request(http_request, http_options, stream=False)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\google\genai\_api_client.py", line 1224, in _request
+    return self._retry(self._request_once, http_request, stream)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\tenacity\__init__.py", line 477, in __call__
+    do = self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\tenacity\__init__.py", line 378, in iter
+    result = action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\tenacity\__init__.py", line 420, in exc_check
+    raise retry_exc.reraise()
+          ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\tenacity\__init__.py", line 187, in reraise
+    raise self.last_attempt.result()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\tenacity\__init__.py", line 480, in __call__
+    result = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\google\genai\_api_client.py", line 1201, in _request_once
+    errors.APIError.raise_for_response(response)
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\google\genai\errors.py", line 121, in raise_for_response
+    cls.raise_error(response.status_code, response_json, response)
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\google\genai\errors.py", line 148, in raise_error
+    raise ServerError(status_code, response_json, response)
+google.genai.errors.ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\operate.py", line 2966, in _process_with_semaphore
+    raise prefixed_exception from e
+RuntimeError: chunk-5abc7cc09df73ceafe27c7e348148e43: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}} (Original exception could not be reconstructed: APIError.__init__() missing 1 required positional argument: 'response_json')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\lightrag.py", line 1903, in process_document
+    chunk_results = await entity_relation_task
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\lightrag.py", line 2187, in _process_extract_entities
+    raise e
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\lightrag.py", line 2172, in _process_extract_entities
+    chunk_results = await extract_entities(
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\operate.py", line 3008, in extract_entities
+    raise prefixed_exception from first_exception
+RuntimeError: C[1/1]: chunk-5abc7cc09df73ceafe27c7e348148e43: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}} (Original exception could not be reconstructed: APIError.__init__() missing 1 required positional argument: 'response_json')
+
+2026-01-03 20:24:23,122 - lightrag - ERROR - Failed to extract document 1/1: unknown_source
+2026-01-03 20:24:23,132 - lightrag - INFO - Enqueued document processing pipeline stopped
+2026-01-03 20:24:48,989 - lightrag - INFO -  == LLM cache == saving: hybrid:keywords:7fcdc77ae15d39ba8df0ed945ad6c382
+2026-01-03 20:24:52,185 - lightrag - INFO - Query nodes: Prophecy, Deity birth, Infanticide, Demon king, Hindu mythology (top_k:3, cosine:0.2)
+2026-01-03 20:24:55,392 - lightrag - INFO - Local query: 3 entites, 16 relations
+2026-01-03 20:24:55,392 - lightrag - INFO - Query edges: Krishna's birth, King Kansa's fear, Kansa's actions (top_k:3, cosine:0.2)
+2026-01-03 20:24:58,436 - lightrag - INFO - Global query: 5 entites, 3 relations
+2026-01-03 20:24:58,437 - lightrag - INFO - Raw search results: 5 entities, 16 relations, 0 vector chunks
+2026-01-03 20:24:58,441 - lightrag - INFO - After truncation: 5 entities, 16 relations
+2026-01-03 20:24:58,443 - lightrag - INFO - Selecting 1 from 1 entity-related chunks by vector similarity
+2026-01-03 20:24:58,447 - lightrag - INFO - Find no additional relations-related chunks from 16 relations
+2026-01-03 20:24:58,447 - lightrag - INFO - Round-robin merged chunks: 1 -> 1 (deduplicated 0)
+2026-01-03 20:24:58,451 - lightrag - WARNING - Rerank is enabled but no rerank model is configured. Please set up a rerank model or set enable_rerank=False in query parameters.
+2026-01-03 20:24:58,453 - lightrag - INFO - Final context: 5 entities, 16 relations, 1 chunks
+2026-01-03 20:24:58,454 - lightrag - INFO - Final chunks S+F/O: E5/1
+2026-01-03 20:25:00,189 - lightrag - INFO -  == LLM cache == saving: hybrid:query:ab42253b7a2be0d5da01f3e4d4128d54
+2026-01-03 20:25:18,972 - lightrag - INFO -  == LLM cache == saving: hybrid:keywords:d406b39092d269da31b582359f9b4fc8
+2026-01-03 20:25:22,675 - lightrag - INFO - Query nodes: Mahabharata, Bhagavad Gita, Duty, Dharma, Spiritual guidance (top_k:3, cosine:0.2)
+2026-01-03 20:25:25,785 - lightrag - INFO - Local query: 3 entites, 4 relations
+2026-01-03 20:25:25,786 - lightrag - INFO - Query edges: Krishna, Role, Battlefield of Kurukshetra, Epic literature (top_k:3, cosine:0.2)
+2026-01-03 20:25:28,838 - lightrag - INFO - Global query: 4 entites, 3 relations
+2026-01-03 20:25:28,839 - lightrag - INFO - Raw search results: 7 entities, 7 relations, 0 vector chunks
+2026-01-03 20:25:28,842 - lightrag - INFO - After truncation: 7 entities, 7 relations
+2026-01-03 20:25:28,844 - lightrag - INFO - Selecting 1 from 1 entity-related chunks by vector similarity
+2026-01-03 20:25:28,847 - lightrag - INFO - Find no additional relations-related chunks from 7 relations
+2026-01-03 20:25:28,848 - lightrag - INFO - Round-robin merged chunks: 1 -> 1 (deduplicated 0)
+2026-01-03 20:25:28,852 - lightrag - WARNING - Rerank is enabled but no rerank model is configured. Please set up a rerank model or set enable_rerank=False in query parameters.
+2026-01-03 20:25:28,855 - lightrag - INFO - Final context: 7 entities, 7 relations, 1 chunks
+2026-01-03 20:25:28,855 - lightrag - INFO - Final chunks S+F/O: E7/1
+2026-01-03 20:25:30,744 - lightrag - INFO -  == LLM cache == saving: hybrid:query:d2c14c8f727166ff7b2c50635604480b
+2026-01-03 20:27:38,559 - lightrag - INFO - [] Created new empty graph file: C:\Users\DELL\Desktop\data/rag_storage\graph_chunk_entity_relation.graphml
+2026-01-03 20:27:38,562 - lightrag - INFO - [] Process 15316 KV load full_docs with 0 records
+2026-01-03 20:27:38,563 - lightrag - INFO - [] Process 15316 KV load text_chunks with 0 records
+2026-01-03 20:27:38,564 - lightrag - INFO - [] Process 15316 KV load full_entities with 0 records
+2026-01-03 20:27:38,564 - lightrag - INFO - [] Process 15316 KV load full_relations with 0 records
+2026-01-03 20:27:38,565 - lightrag - INFO - [] Process 15316 KV load entity_chunks with 0 records
+2026-01-03 20:27:38,565 - lightrag - INFO - [] Process 15316 KV load relation_chunks with 0 records
+2026-01-03 20:27:38,567 - lightrag - INFO - [] Process 15316 KV load llm_response_cache with 0 records
+2026-01-03 20:27:38,568 - lightrag - INFO - [] Process 15316 doc status load doc_status with 0 records
+2026-01-03 20:28:24,292 - lightrag - INFO - Processing 1 document(s)
+2026-01-03 20:28:24,292 - lightrag - INFO - Extracting stage 1/1: unknown_source
+2026-01-03 20:28:24,293 - lightrag - INFO - Processing d-id: doc-5abc7cc09df73ceafe27c7e348148e43
+2026-01-03 20:28:24,316 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2026-01-03 20:28:28,379 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2026-01-03 20:28:37,645 - lightrag - ERROR - LLM func: Error in decorated function for task 1924654272128_2588001.234: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-01-03 20:28:37,646 - lightrag - ERROR - Failed to extract entities and relationships: C[1/1]: chunk-5abc7cc09df73ceafe27c7e348148e43: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}} (Original exception could not be reconstructed: APIError.__init__() missing 1 required positional argument: 'response_json')
+2026-01-03 20:28:37,661 - lightrag - ERROR - Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\operate.py", line 2962, in _process_with_semaphore
+    return await _process_single_content(chunk)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\operate.py", line 2847, in _process_single_content
+    final_result, timestamp = await use_llm_func_with_cache(
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\utils.py", line 2029, in use_llm_func_with_cache
+    res: str = await use_llm_func(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\utils.py", line 1016, in wait_func
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\utils.py", line 720, in worker
+    result = await asyncio.wait_for(
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python311\Lib\asyncio\tasks.py", line 489, in wait_for
+    return fut.result()
+           ^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\llm\gemini.py", line 446, in gemini_model_complete
+    return await gemini_complete_if_cache(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\tenacity\asyncio\__init__.py", line 189, in async_wrapped
+    return await copy(fn, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\tenacity\asyncio\__init__.py", line 111, in __call__
+    do = await self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\tenacity\asyncio\__init__.py", line 153, in iter
+    result = await action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\tenacity\_utils.py", line 99, in inner
+    return call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\tenacity\__init__.py", line 400, in <lambda>
+    self._add_action_func(lambda rs: rs.outcome.result())
+                                     ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\tenacity\asyncio\__init__.py", line 114, in __call__
+    result = await fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\llm\gemini.py", line 386, in gemini_complete_if_cache
+    response = await asyncio.to_thread(_call_model)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python311\Lib\asyncio\threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\llm\gemini.py", line 282, in _call_model
+    return client.models.generate_content(**request_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\google\genai\models.py", line 5203, in generate_content
+    response = self._generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\google\genai\models.py", line 3985, in _generate_content
+    response = self._api_client.request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\google\genai\_api_client.py", line 1388, in request
+    response = self._request(http_request, http_options, stream=False)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\google\genai\_api_client.py", line 1224, in _request
+    return self._retry(self._request_once, http_request, stream)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\tenacity\__init__.py", line 477, in __call__
+    do = self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\tenacity\__init__.py", line 378, in iter
+    result = action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\tenacity\__init__.py", line 420, in exc_check
+    raise retry_exc.reraise()
+          ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\tenacity\__init__.py", line 187, in reraise
+    raise self.last_attempt.result()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\tenacity\__init__.py", line 480, in __call__
+    result = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\google\genai\_api_client.py", line 1201, in _request_once
+    errors.APIError.raise_for_response(response)
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\google\genai\errors.py", line 121, in raise_for_response
+    cls.raise_error(response.status_code, response_json, response)
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\google\genai\errors.py", line 148, in raise_error
+    raise ServerError(status_code, response_json, response)
+google.genai.errors.ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\operate.py", line 2966, in _process_with_semaphore
+    raise prefixed_exception from e
+RuntimeError: chunk-5abc7cc09df73ceafe27c7e348148e43: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}} (Original exception could not be reconstructed: APIError.__init__() missing 1 required positional argument: 'response_json')
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\lightrag.py", line 1903, in process_document
+    chunk_results = await entity_relation_task
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\lightrag.py", line 2187, in _process_extract_entities
+    raise e
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\lightrag.py", line 2172, in _process_extract_entities
+    chunk_results = await extract_entities(
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\Desktop\akamai_bot\.venv\Lib\site-packages\lightrag\operate.py", line 3008, in extract_entities
+    raise prefixed_exception from first_exception
+RuntimeError: C[1/1]: chunk-5abc7cc09df73ceafe27c7e348148e43: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}} (Original exception could not be reconstructed: APIError.__init__() missing 1 required positional argument: 'response_json')
+
+2026-01-03 20:28:37,686 - lightrag - ERROR - Failed to extract document 1/1: unknown_source
+2026-01-03 20:28:37,696 - lightrag - INFO - Enqueued document processing pipeline stopped
