@@ -1,0 +1,655 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d13" for="edge" attr.name="truncate" attr.type="string"/>
+<key id="d12" for="edge" attr.name="created_at" attr.type="long"/>
+<key id="d11" for="edge" attr.name="file_path" attr.type="string"/>
+<key id="d10" for="edge" attr.name="source_id" attr.type="string"/>
+<key id="d9" for="edge" attr.name="keywords" attr.type="string"/>
+<key id="d8" for="edge" attr.name="description" attr.type="string"/>
+<key id="d7" for="edge" attr.name="weight" attr.type="double"/>
+<key id="d6" for="node" attr.name="truncate" attr.type="string"/>
+<key id="d5" for="node" attr.name="created_at" attr.type="long"/>
+<key id="d4" for="node" attr.name="file_path" attr.type="string"/>
+<key id="d3" for="node" attr.name="source_id" attr.type="string"/>
+<key id="d2" for="node" attr.name="description" attr.type="string"/>
+<key id="d1" for="node" attr.name="entity_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="entity_id" attr.type="string"/>
+<graph edgedefault="undirected"><node id="Marrowgate">
+  <data key="d0">Marrowgate</data>
+  <data key="d1">location</data>
+  <data key="d2">Marrowgate is a city that completed a renovation of Alder Street in 2037.</data>
+  <data key="d3">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1767533044</data>
+  <data key="d6"></data>
+</node>
+<node id="Alder Street">
+  <data key="d0">Alder Street</data>
+  <data key="d1">location</data>
+  <data key="d2">Alder Street is a street in Marrowgate that underwent renovation, leading to the discovery of an underground archive.</data>
+  <data key="d3">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1767533044</data>
+  <data key="d6"></data>
+</node>
+<node id="Water Pipes">
+  <data key="d0">Water Pipes</data>
+  <data key="d1">artifact</data>
+  <data key="d2">Water pipes that were century-old and had burst multiple times in the decade prior to 2037.</data>
+  <data key="d3">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1767533044</data>
+  <data key="d6"></data>
+</node>
+<node id="Jonah Feld">
+  <data key="d0">Jonah Feld</data>
+  <data key="d1">person</data>
+  <data key="d2">Jonah Feld is a construction worker who discovered a sealed underground room beneath Alder Street.</data>
+  <data key="d3">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1767533045</data>
+  <data key="d6"></data>
+</node>
+<node id="The Underground Room">
+  <data key="d0">The Underground Room</data>
+  <data key="d1">location</data>
+  <data key="d2">A sealed underground room, no larger than a subway car, discovered beneath Alder Street.</data>
+  <data key="d3">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1767533045</data>
+  <data key="d6"></data>
+</node>
+<node id="127 Identical Boxes">
+  <data key="d0">127 Identical Boxes</data>
+  <data key="d1">artifact</data>
+  <data key="d2">127 identical boxes found in the underground room, each containing a single notebook and labeled with a date.</data>
+  <data key="d3">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1767533045</data>
+  <data key="d6"></data>
+</node>
+<node id="Notebooks">
+  <data key="d0">Notebooks</data>
+  <data key="d1">artifact</data>
+  <data key="d2">Notebooks found in boxes within the underground room, containing predictions and verifications written by Eleanor Pike.</data>
+  <data key="d3">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1767533045</data>
+  <data key="d6"></data>
+</node>
+<node id="March 4, 1961">
+  <data key="d0">March 4, 1961</data>
+  <data key="d1">data</data>
+  <data key="d2">The earliest date found on a box containing a notebook in the underground archive.</data>
+  <data key="d3">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1767533046</data>
+  <data key="d6"></data>
+</node>
+<node id="October 19, 1989">
+  <data key="d0">October 19, 1989</data>
+  <data key="d1">data</data>
+  <data key="d2">The latest date found on a box containing a notebook in the underground archive, also the date of Eleanor Pike's final entry.</data>
+  <data key="d3">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1767533048</data>
+  <data key="d6"></data>
+</node>
+<node id="Eleanor Pike">
+  <data key="d0">Eleanor Pike</data>
+  <data key="d1">person</data>
+  <data key="d2">Eleanor Pike was an archivist employed by the Marrowgate Historical Office who wrote notebooks containing predictions.</data>
+  <data key="d3">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1767533049</data>
+  <data key="d6"></data>
+</node>
+<node id="Marrowgate Historical Office">
+  <data key="d0">Marrowgate Historical Office</data>
+  <data key="d1">organization</data>
+  <data key="d2">The Marrowgate Historical Office is where Eleanor Pike was employed as an archivist.</data>
+  <data key="d3">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1767533049</data>
+  <data key="d6"></data>
+</node>
+<node id="Public Documents">
+  <data key="d0">Public Documents</data>
+  <data key="d1">data</data>
+  <data key="d2">Property deeds, census corrections, and zoning disputes that Eleanor Pike was responsible for cataloging.</data>
+  <data key="d3">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1767533049</data>
+  <data key="d6"></data>
+</node>
+<node id="Predictive Method">
+  <data key="d0">Predictive Method</data>
+  <data key="d1">method</data>
+  <data key="d2">A method used in Eleanor Pike's notebooks involving a minor event, a calm prediction, and a later verification in red ink.</data>
+  <data key="d3">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1767533050</data>
+  <data key="d6"></data>
+</node>
+<node id="Form 11-C">
+  <data key="d0">Form 11-C</data>
+  <data key="d1">data</data>
+  <data key="d2">A specific form mentioned in an entry regarding a clerk's failure to forward it, causing a postponement.</data>
+  <data key="d3">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1767533050</data>
+  <data key="d6"></data>
+</node>
+<node id="June 12, 1974">
+  <data key="d0">June 12, 1974</data>
+  <data key="d1">data</data>
+  <data key="d2">The date of an entry in Eleanor Pike's notebook detailing a prediction about a river gate inspection.</data>
+  <data key="d3">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1767533050</data>
+  <data key="d6"></data>
+</node>
+<node id="July 2, 1974">
+  <data key="d0">July 2, 1974</data>
+  <data key="d1">data</data>
+  <data key="d2">The verification date for the June 12, 1974 prediction regarding the river gate inspection.</data>
+  <data key="d3">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1767533051</data>
+  <data key="d6"></data>
+</node>
+<node id="August 3, 1981">
+  <data key="d0">August 3, 1981</data>
+  <data key="d1">data</data>
+  <data key="d2">The date of an entry in Eleanor Pike's notebook predicting the failure of a classroom door hinge.</data>
+  <data key="d3">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1767533053</data>
+  <data key="d6"></data>
+</node>
+<node id="October 14, 1981">
+  <data key="d0">October 14, 1981</data>
+  <data key="d1">data</data>
+  <data key="d2">The verification date for the August 3, 1981 prediction about the classroom door hinge.</data>
+  <data key="d3">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1767533053</data>
+  <data key="d6"></data>
+</node>
+<node id="Northlake University">
+  <data key="d0">Northlake University</data>
+  <data key="d1">organization</data>
+  <data key="d2">Northlake University is an institution whose team digitized Eleanor Pike's notebooks for statistical analysis.</data>
+  <data key="d3">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1767533054</data>
+  <data key="d6"></data>
+</node>
+<node id="Statistical Analysis">
+  <data key="d0">Statistical Analysis</data>
+  <data key="d1">method</data>
+  <data key="d2">A method used by Northlake University to analyze the accuracy of predictions in Eleanor Pike's notebooks.</data>
+  <data key="d3">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1767533054</data>
+  <data key="d6"></data>
+</node>
+<node id="3,421 Predictions">
+  <data key="d0">3,421 Predictions</data>
+  <data key="d1">data</data>
+  <data key="d2">The total number of predictions made by Eleanor Pike across her notebooks.</data>
+  <data key="d3">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1767533055</data>
+  <data key="d6"></data>
+</node>
+<node id="Four Incorrect Predictions">
+  <data key="d0">Four Incorrect Predictions</data>
+  <data key="d1">data</data>
+  <data key="d2">The four predictions in Eleanor Pike's notebooks that were inaccurate, all involving herself.</data>
+  <data key="d3">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1767533055</data>
+  <data key="d6"></data>
+</node>
+<node id="January 9, 1988">
+  <data key="d0">January 9, 1988</data>
+  <data key="d1">data</data>
+  <data key="d2">The date of an incorrect prediction made by Eleanor Pike regarding her resignation.</data>
+  <data key="d3">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1767533055</data>
+  <data key="d6"></data>
+</node>
+<node id="February 2, 1988">
+  <data key="d0">February 2, 1988</data>
+  <data key="d1">data</data>
+  <data key="d2">The date Eleanor Pike vanished from work, shortly after her planned resignation date.</data>
+  <data key="d3">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1767533055</data>
+  <data key="d6"></data>
+</node>
+<node id="Alder Leaf">
+  <data key="d0">Alder Leaf</data>
+  <data key="d1">naturalobject</data>
+  <data key="d2">A pressed alder leaf found in Eleanor Pike's final notebook.</data>
+  <data key="d3">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1767533056</data>
+  <data key="d6"></data>
+</node>
+<node id="Steel and Concrete">
+  <data key="d0">Steel and Concrete</data>
+  <data key="d1">artifact</data>
+  <data key="d2">Materials used to permanently seal the underground room after its rediscovery.</data>
+  <data key="d3">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1767533058</data>
+  <data key="d6"></data>
+</node>
+<node id="Researchers, Planners, and Risk Analysts">
+  <data key="d0">Researchers, Planners, and Risk Analysts</data>
+  <data key="d1">person</data>
+  <data key="d2">Groups among whom copies of Eleanor Pike's notebooks circulate.</data>
+  <data key="d3">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1767533058</data>
+  <data key="d6"></data>
+</node>
+<node id="Small Mistakes">
+  <data key="d0">Small Mistakes</data>
+  <data key="d1">concept</data>
+  <data key="d2">A concept that Eleanor Pike's notebooks suggest have significant consequences, even if they appear minor.</data>
+  <data key="d3">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1767533059</data>
+  <data key="d6"></data>
+</node>
+<node id="The Archive Beneath Alder Street">
+  <data key="d0">The Archive Beneath Alder Street</data>
+  <data key="d1">content</data>
+  <data key="d2">The collection of notebooks detailing Eleanor Pike's predictions, discovered in a sealed underground room.</data>
+  <data key="d3">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1767533059</data>
+  <data key="d6"></data>
+</node>
+<node id="City Records">
+  <data key="d0">City Records</data>
+  <data key="d1">data</data>
+  <data key="d2">City records provided information about Eleanor Pike's employment history with the Marrowgate Historical Office.</data>
+  <data key="d3">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1767533059</data>
+  <data key="d6"></data>
+</node>
+<node id="River Gate Inspection">
+  <data key="d0">River Gate Inspection</data>
+  <data key="d1">event</data>
+  <data key="d2">The river gate inspection was postponed due to missing paperwork (Form 11-C).</data>
+  <data key="d3">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1767533059</data>
+  <data key="d6"></data>
+</node>
+<node id="Classroom 204">
+  <data key="d0">Classroom 204</data>
+  <data key="d1">location</data>
+  <data key="d2">Classroom 204 is a location where a door hinge was predicted to fail.</data>
+  <data key="d3">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1767533060</data>
+  <data key="d6"></data>
+</node>
+<node id="Autumn">
+  <data key="d0">Autumn</data>
+  <data key="d1">data</data>
+  <data key="d2">The season during which the left hinge of Classroom 204 was predicted to fail.</data>
+  <data key="d3">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1767533062</data>
+  <data key="d6"></data>
+</node>
+<node id="The Pattern">
+  <data key="d0">The Pattern</data>
+  <data key="d1">concept</data>
+  <data key="d2">The Pattern refers to the statistically high accuracy of Eleanor Pike's predictions, with exceptions involving herself.</data>
+  <data key="d3">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1767533062</data>
+  <data key="d6"></data>
+</node>
+<node id="Winter">
+  <data key="d0">Winter</data>
+  <data key="d1">data</data>
+  <data key="d2">The season Eleanor Pike mentioned in her predicted resignation entry.</data>
+  <data key="d3">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1767533062</data>
+  <data key="d6"></data>
+</node>
+<node id="The Last Notebook">
+  <data key="d0">The Last Notebook</data>
+  <data key="d1">content</data>
+  <data key="d2">The Last Notebook is the final notebook by Eleanor Pike, dated October 19, 1989, containing a single entry about the archive's purpose.</data>
+  <data key="d3">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1767533063</data>
+  <data key="d6"></data>
+</node>
+<edge source="Marrowgate" target="Alder Street">
+  <data key="d7">1.0</data>
+  <data key="d8">Alder Street is located in the city of Marrowgate.</data>
+  <data key="d9">city,street</data>
+  <data key="d10">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d11">unknown_source</data>
+  <data key="d12">1767533064</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Alder Street" target="Water Pipes">
+  <data key="d7">1.0</data>
+  <data key="d8">Water pipes beneath Alder Street were replaced during a renovation.</data>
+  <data key="d9">infrastructure,renovation</data>
+  <data key="d10">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d11">unknown_source</data>
+  <data key="d12">1767533068</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Alder Street" target="Jonah Feld">
+  <data key="d7">1.0</data>
+  <data key="d8">Jonah Feld was excavating Alder Street when he made a discovery.</data>
+  <data key="d9">discovery,excavation</data>
+  <data key="d10">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d11">unknown_source</data>
+  <data key="d12">1767533069</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Jonah Feld" target="The Underground Room">
+  <data key="d7">1.0</data>
+  <data key="d8">Jonah Feld discovered the sealed underground room.</data>
+  <data key="d9">discovery,location</data>
+  <data key="d10">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d11">unknown_source</data>
+  <data key="d12">1767533064</data>
+  <data key="d13"></data>
+</edge>
+<edge source="The Underground Room" target="127 Identical Boxes">
+  <data key="d7">1.0</data>
+  <data key="d8">The underground room contained 127 identical boxes.</data>
+  <data key="d9">contents,storage</data>
+  <data key="d10">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d11">unknown_source</data>
+  <data key="d12">1767533066</data>
+  <data key="d13"></data>
+</edge>
+<edge source="The Underground Room" target="Steel and Concrete">
+  <data key="d7">1.0</data>
+  <data key="d8">The underground room was sealed with steel and concrete.</data>
+  <data key="d9">permanence,sealing</data>
+  <data key="d10">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d11">unknown_source</data>
+  <data key="d12">1767533075</data>
+  <data key="d13"></data>
+</edge>
+<edge source="127 Identical Boxes" target="Notebooks">
+  <data key="d7">1.0</data>
+  <data key="d8">Each of the 127 identical boxes contained a single notebook.</data>
+  <data key="d9">container,content</data>
+  <data key="d10">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d11">unknown_source</data>
+  <data key="d12">1767533069</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Notebooks" target="Eleanor Pike">
+  <data key="d7">1.0</data>
+  <data key="d8">The notebooks were written by Eleanor Pike.</data>
+  <data key="d9">author,content</data>
+  <data key="d10">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d11">unknown_source</data>
+  <data key="d12">1767533064</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Notebooks" target="Predictive Method">
+  <data key="d7">1.0</data>
+  <data key="d8">The notebooks followed a specific predictive method.</data>
+  <data key="d9">documentation,structure</data>
+  <data key="d10">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d11">unknown_source</data>
+  <data key="d12">1767533066</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Notebooks" target="Northlake University">
+  <data key="d7">1.0</data>
+  <data key="d8">Northlake University digitized the notebooks for statistical analysis.</data>
+  <data key="d9">analysis,digitization</data>
+  <data key="d10">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d11">unknown_source</data>
+  <data key="d12">1767533072</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Notebooks" target="Statistical Analysis">
+  <data key="d7">1.0</data>
+  <data key="d8">Statistical analysis was performed on the content of the notebooks.</data>
+  <data key="d9">data processing,research</data>
+  <data key="d10">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d11">unknown_source</data>
+  <data key="d12">1767533075</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Notebooks" target="Alder Leaf">
+  <data key="d7">1.0</data>
+  <data key="d8">The final notebook contained a pressed alder leaf.</data>
+  <data key="d9">artifact,content</data>
+  <data key="d10">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d11">unknown_source</data>
+  <data key="d12">1767533077</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Notebooks" target="Researchers, Planners, and Risk Analysts">
+  <data key="d7">1.0</data>
+  <data key="d8">Copies of the notebooks circulate among researchers, planners, and risk analysts.</data>
+  <data key="d9">circulation,distribution</data>
+  <data key="d10">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d11">unknown_source</data>
+  <data key="d12">1767533079</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Notebooks" target="The Archive Beneath Alder Street">
+  <data key="d7">1.0</data>
+  <data key="d8">The Archive Beneath Alder Street is comprised of Eleanor Pike's notebooks.</data>
+  <data key="d9">collection,content</data>
+  <data key="d10">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d11">unknown_source</data>
+  <data key="d12">1767533081</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Notebooks" target="The Pattern">
+  <data key="d7">1.0</data>
+  <data key="d8">Analysis of the notebooks revealed a consistent predictive pattern.</data>
+  <data key="d9">documentation,observation</data>
+  <data key="d10">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d11">unknown_source</data>
+  <data key="d12">1767533083</data>
+  <data key="d13"></data>
+</edge>
+<edge source="October 19, 1989" target="Eleanor Pike">
+  <data key="d7">1.0</data>
+  <data key="d8">Eleanor Pike's final notebook entry was dated October 19, 1989.</data>
+  <data key="d9">date,final entry</data>
+  <data key="d10">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d11">unknown_source</data>
+  <data key="d12">1767533081</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Eleanor Pike" target="Marrowgate Historical Office">
+  <data key="d7">1.0</data>
+  <data key="d8">Eleanor Pike was employed by the Marrowgate Historical Office.</data>
+  <data key="d9">employment,historical records</data>
+  <data key="d10">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d11">unknown_source</data>
+  <data key="d12">1767533066</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Eleanor Pike" target="Public Documents">
+  <data key="d7">1.0</data>
+  <data key="d8">Eleanor Pike's official role was to catalog public documents.</data>
+  <data key="d9">cataloging,role</data>
+  <data key="d10">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d11">unknown_source</data>
+  <data key="d12">1767533069</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Eleanor Pike" target="Four Incorrect Predictions">
+  <data key="d7">1.0</data>
+  <data key="d8">The four incorrect predictions involved Eleanor Pike herself.</data>
+  <data key="d9">inaccuracy,subject</data>
+  <data key="d10">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d11">unknown_source</data>
+  <data key="d12">1767533075</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Eleanor Pike" target="January 9, 1988">
+  <data key="d7">1.0</data>
+  <data key="d8">Eleanor Pike made a prediction on January 9, 1988, about her resignation.</data>
+  <data key="d9">date,prediction</data>
+  <data key="d10">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d11">unknown_source</data>
+  <data key="d12">1767533077</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Eleanor Pike" target="February 2, 1988">
+  <data key="d7">1.0</data>
+  <data key="d8">Eleanor Pike vanished on February 2, 1988.</data>
+  <data key="d9">date,event</data>
+  <data key="d10">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d11">unknown_source</data>
+  <data key="d12">1767533079</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Eleanor Pike" target="Small Mistakes">
+  <data key="d7">1.0</data>
+  <data key="d8">Eleanor Pike's notebooks suggest that small mistakes are rarely small.</data>
+  <data key="d9">concept,influence</data>
+  <data key="d10">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d11">unknown_source</data>
+  <data key="d12">1767533083</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Eleanor Pike" target="The Archive Beneath Alder Street">
+  <data key="d7">1.0</data>
+  <data key="d8">Eleanor Pike created the archive discovered beneath Alder Street.</data>
+  <data key="d9">creator,discovered archive</data>
+  <data key="d10">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d11">unknown_source</data>
+  <data key="d12">1767533085</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Eleanor Pike" target="City Records">
+  <data key="d7">1.0</data>
+  <data key="d8">City records detail Eleanor Pike's employment at the Marrowgate Historical Office.</data>
+  <data key="d9">employment history,source</data>
+  <data key="d10">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d11">unknown_source</data>
+  <data key="d12">1767533086</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Eleanor Pike" target="Winter">
+  <data key="d7">1.0</data>
+  <data key="d8">Eleanor Pike's predicted resignation was to occur before winter ended.</data>
+  <data key="d9">resignation,timing</data>
+  <data key="d10">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d11">unknown_source</data>
+  <data key="d12">1767533087</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Eleanor Pike" target="The Last Notebook">
+  <data key="d7">1.0</data>
+  <data key="d8">The last notebook contains Eleanor Pike's final entry.</data>
+  <data key="d9">author,final entry</data>
+  <data key="d10">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d11">unknown_source</data>
+  <data key="d12">1767533088</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Predictive Method" target="Form 11-C">
+  <data key="d7">1.0</data>
+  <data key="d8">Form 11-C was part of an example illustrating the predictive method.</data>
+  <data key="d9">example,specific event</data>
+  <data key="d10">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d11">unknown_source</data>
+  <data key="d12">1767533069</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Predictive Method" target="June 12, 1974">
+  <data key="d7">1.0</data>
+  <data key="d8">An entry dated June 12, 1974, exemplified the predictive method.</data>
+  <data key="d9">date,example</data>
+  <data key="d10">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d11">unknown_source</data>
+  <data key="d12">1767533071</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Predictive Method" target="August 3, 1981">
+  <data key="d7">1.0</data>
+  <data key="d8">An entry dated August 3, 1981, exemplified the predictive method.</data>
+  <data key="d9">date,example</data>
+  <data key="d10">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d11">unknown_source</data>
+  <data key="d12">1767533073</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Predictive Method" target="River Gate Inspection">
+  <data key="d7">1.0</data>
+  <data key="d8">A prediction in the notebooks concerned the river gate inspection being postponed.</data>
+  <data key="d9">event,prediction</data>
+  <data key="d10">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d11">unknown_source</data>
+  <data key="d12">1767533079</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Predictive Method" target="Classroom 204">
+  <data key="d7">1.0</data>
+  <data key="d8">A prediction in the notebooks involved the failure of a hinge in Classroom 204.</data>
+  <data key="d9">location,prediction</data>
+  <data key="d10">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d11">unknown_source</data>
+  <data key="d12">1767533081</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Statistical Analysis" target="3,421 Predictions">
+  <data key="d7">1.0</data>
+  <data key="d8">Statistical analysis revealed 3,421 predictions were made.</data>
+  <data key="d9">accuracy,quantitative result</data>
+  <data key="d10">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d11">unknown_source</data>
+  <data key="d12">1767533071</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Statistical Analysis" target="Four Incorrect Predictions">
+  <data key="d7">1.0</data>
+  <data key="d8">Statistical analysis identified four incorrect predictions.</data>
+  <data key="d9">error,quantitative result</data>
+  <data key="d10">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d11">unknown_source</data>
+  <data key="d12">1767533074</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Alder Leaf" target="The Last Notebook">
+  <data key="d7">1.0</data>
+  <data key="d8">The last notebook contained a pressed alder leaf.</data>
+  <data key="d9">artifact,content</data>
+  <data key="d10">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d11">unknown_source</data>
+  <data key="d12">1767533083</data>
+  <data key="d13"></data>
+</edge>
+<edge source="Classroom 204" target="Autumn">
+  <data key="d7">1.0</data>
+  <data key="d8">The prediction about the hinge failure in Classroom 204 was set to occur during autumn.</data>
+  <data key="d9">location,timing</data>
+  <data key="d10">chunk-8a88eacc529e70aad50d8bf4fe7b0912</data>
+  <data key="d11">unknown_source</data>
+  <data key="d12">1767533083</data>
+  <data key="d13"></data>
+</edge>
+</graph></graphml>

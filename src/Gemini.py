@@ -3,9 +3,13 @@ from src.schemas import LLMResponse
 from src.all_prompts import Gemini_Chat_Prompt
 from config.common_config import options
 class Gemini:
-    def __init__(self, model: str="gemini-2.5-flash-lite"):
+    def __init__(self, model: str="gemini-2.5-flash-lite", api_key: str = None):
         self.__model = model
-        self.__client = genai.Client(api_key=options["gemini_api_key"])
+        # Use provided API key, or fallback to environment variable
+        api_key = api_key if api_key else options["gemini_api_key"]
+        if not api_key:
+            raise ValueError("GEMINI_API_KEY is not set in environment variables")
+        self.__client = genai.Client(api_key=api_key)
         
     async def chat_with_gemini(self, user_message: str, response_format: LLMResponse):
         response = await self.__client.aio.models.generate_content(
